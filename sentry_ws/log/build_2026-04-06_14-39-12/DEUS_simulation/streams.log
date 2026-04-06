@@ -1,0 +1,4 @@
+[0.042s] Invoking command in '/home/lzy/sentry_ws/build/DEUS_simulation': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/lzy/sentry_ws/src/DEUS_simulation -DCMAKE_INSTALL_PREFIX=/home/lzy/sentry_ws/install/DEUS_simulation
+[0.082s] [0mCMake Error: The source directory "/home/lzy/sentry_ws/src/DEUS_simulation" does not appear to contain CMakeLists.txt.
+[0.083s] Specify --help for usage, or press the help button on the CMake GUI.[0m
+[0.084s] Invoked command in '/home/lzy/sentry_ws/build/DEUS_simulation' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/lzy/sentry_ws/src/DEUS_simulation -DCMAKE_INSTALL_PREFIX=/home/lzy/sentry_ws/install/DEUS_simulation

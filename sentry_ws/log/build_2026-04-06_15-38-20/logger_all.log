@@ -1,0 +1,220 @@
+[0.250s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.250s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x76cc2ca2f5b0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x76cc2cbe4f10>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x76cc2cbe4f10>>)
+[0.556s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.556s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.556s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.556s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.556s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.557s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.557s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/lzy/sentry_ws'
+[0.557s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.557s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.557s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.557s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.557s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.558s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.558s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.558s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.558s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.577s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.577s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.577s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.577s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.578s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.578s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.578s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.578s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.578s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.579s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.579s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.579s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.579s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.580s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.580s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.580s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.580s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.580s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.580s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.580s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.580s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.581s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.581s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.581s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.581s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.581s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.581s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.581s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.581s] Level 1:colcon.colcon_core.package_identification:_identify(src/DEUS_simulation) by extensions ['ignore', 'ignore_ament_install']
+[0.581s] Level 1:colcon.colcon_core.package_identification:_identify(src/DEUS_simulation) by extension 'ignore'
+[0.581s] Level 1:colcon.colcon_core.package_identification:_identify(src/DEUS_simulation) by extension 'ignore_ament_install'
+[0.582s] Level 1:colcon.colcon_core.package_identification:_identify(src/DEUS_simulation) by extensions ['colcon_pkg']
+[0.582s] Level 1:colcon.colcon_core.package_identification:_identify(src/DEUS_simulation) by extension 'colcon_pkg'
+[0.582s] Level 1:colcon.colcon_core.package_identification:_identify(src/DEUS_simulation) by extensions ['colcon_meta']
+[0.582s] Level 1:colcon.colcon_core.package_identification:_identify(src/DEUS_simulation) by extension 'colcon_meta'
+[0.582s] Level 1:colcon.colcon_core.package_identification:_identify(src/DEUS_simulation) by extensions ['ros']
+[0.582s] Level 1:colcon.colcon_core.package_identification:_identify(src/DEUS_simulation) by extension 'ros'
+[0.588s] DEBUG:colcon.colcon_core.package_identification:Package 'src/DEUS_simulation' with type 'ros.ament_cmake' and name 'deus_simulation'
+[0.588s] Level 1:colcon.colcon_core.package_identification:_identify(src/Livox-SDK2) by extensions ['ignore', 'ignore_ament_install']
+[0.588s] Level 1:colcon.colcon_core.package_identification:_identify(src/Livox-SDK2) by extension 'ignore'
+[0.588s] Level 1:colcon.colcon_core.package_identification:_identify(src/Livox-SDK2) ignored
+[0.589s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_laser_simulation_ros2-main) by extensions ['ignore', 'ignore_ament_install']
+[0.589s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_laser_simulation_ros2-main) by extension 'ignore'
+[0.589s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_laser_simulation_ros2-main) by extension 'ignore_ament_install'
+[0.589s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_laser_simulation_ros2-main) by extensions ['colcon_pkg']
+[0.589s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_laser_simulation_ros2-main) by extension 'colcon_pkg'
+[0.590s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_laser_simulation_ros2-main) by extensions ['colcon_meta']
+[0.590s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_laser_simulation_ros2-main) by extension 'colcon_meta'
+[0.590s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_laser_simulation_ros2-main) by extensions ['ros']
+[0.590s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_laser_simulation_ros2-main) by extension 'ros'
+[0.592s] DEBUG:colcon.colcon_core.package_identification:Package 'src/livox_laser_simulation_ros2-main' with type 'ros.ament_cmake' and name 'ros2_livox_simulation'
+[0.593s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_ros_driver2) by extensions ['ignore', 'ignore_ament_install']
+[0.593s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_ros_driver2) by extension 'ignore'
+[0.593s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_ros_driver2) ignored
+[0.593s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.593s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.593s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.594s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.594s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.673s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.673s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.678s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 340 installed packages in /opt/ros/humble
+[0.682s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.767s] Level 5:colcon.colcon_core.verb:set package 'ros2_livox_simulation' build argument 'cmake_args' from command line to 'None'
+[0.768s] Level 5:colcon.colcon_core.verb:set package 'ros2_livox_simulation' build argument 'cmake_target' from command line to 'None'
+[0.768s] Level 5:colcon.colcon_core.verb:set package 'ros2_livox_simulation' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.768s] Level 5:colcon.colcon_core.verb:set package 'ros2_livox_simulation' build argument 'cmake_clean_cache' from command line to 'False'
+[0.768s] Level 5:colcon.colcon_core.verb:set package 'ros2_livox_simulation' build argument 'cmake_clean_first' from command line to 'False'
+[0.768s] Level 5:colcon.colcon_core.verb:set package 'ros2_livox_simulation' build argument 'cmake_force_configure' from command line to 'False'
+[0.768s] Level 5:colcon.colcon_core.verb:set package 'ros2_livox_simulation' build argument 'ament_cmake_args' from command line to 'None'
+[0.768s] Level 5:colcon.colcon_core.verb:set package 'ros2_livox_simulation' build argument 'catkin_cmake_args' from command line to 'None'
+[0.768s] Level 5:colcon.colcon_core.verb:set package 'ros2_livox_simulation' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.768s] DEBUG:colcon.colcon_core.verb:Building package 'ros2_livox_simulation' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lzy/sentry_ws/build/ros2_livox_simulation', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lzy/sentry_ws/install/ros2_livox_simulation', 'merge_install': False, 'path': '/home/lzy/sentry_ws/src/livox_laser_simulation_ros2-main', 'symlink_install': False, 'test_result_base': None}
+[0.769s] Level 5:colcon.colcon_core.verb:set package 'deus_simulation' build argument 'cmake_args' from command line to 'None'
+[0.770s] Level 5:colcon.colcon_core.verb:set package 'deus_simulation' build argument 'cmake_target' from command line to 'None'
+[0.770s] Level 5:colcon.colcon_core.verb:set package 'deus_simulation' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.770s] Level 5:colcon.colcon_core.verb:set package 'deus_simulation' build argument 'cmake_clean_cache' from command line to 'False'
+[0.770s] Level 5:colcon.colcon_core.verb:set package 'deus_simulation' build argument 'cmake_clean_first' from command line to 'False'
+[0.770s] Level 5:colcon.colcon_core.verb:set package 'deus_simulation' build argument 'cmake_force_configure' from command line to 'False'
+[0.770s] Level 5:colcon.colcon_core.verb:set package 'deus_simulation' build argument 'ament_cmake_args' from command line to 'None'
+[0.770s] Level 5:colcon.colcon_core.verb:set package 'deus_simulation' build argument 'catkin_cmake_args' from command line to 'None'
+[0.770s] Level 5:colcon.colcon_core.verb:set package 'deus_simulation' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.771s] DEBUG:colcon.colcon_core.verb:Building package 'deus_simulation' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lzy/sentry_ws/build/deus_simulation', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lzy/sentry_ws/install/deus_simulation', 'merge_install': False, 'path': '/home/lzy/sentry_ws/src/DEUS_simulation', 'symlink_install': False, 'test_result_base': None}
+[0.771s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.774s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.776s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/lzy/sentry_ws/src/livox_laser_simulation_ros2-main' with build type 'ament_cmake'
+[0.777s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/lzy/sentry_ws/src/livox_laser_simulation_ros2-main'
+[0.784s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.784s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.784s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.805s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lzy/sentry_ws/build/ros2_livox_simulation': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/lzy/sentry_ws/src/livox_laser_simulation_ros2-main -DCMAKE_INSTALL_PREFIX=/home/lzy/sentry_ws/install/ros2_livox_simulation
+[5.573s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lzy/sentry_ws/build/ros2_livox_simulation' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/lzy/sentry_ws/src/livox_laser_simulation_ros2-main -DCMAKE_INSTALL_PREFIX=/home/lzy/sentry_ws/install/ros2_livox_simulation
+[5.579s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lzy/sentry_ws/build/ros2_livox_simulation': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/lzy/sentry_ws/build/ros2_livox_simulation -- -j8 -l8
+[48.520s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lzy/sentry_ws/build/ros2_livox_simulation' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/lzy/sentry_ws/build/ros2_livox_simulation -- -j8 -l8
+[48.544s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lzy/sentry_ws/build/ros2_livox_simulation': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/lzy/sentry_ws/build/ros2_livox_simulation
+[48.578s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros2_livox_simulation)
+[48.579s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lzy/sentry_ws/build/ros2_livox_simulation' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/lzy/sentry_ws/build/ros2_livox_simulation
+[48.584s] Level 1:colcon.colcon_core.environment:checking '/home/lzy/sentry_ws/install/ros2_livox_simulation' for CMake module files
+[48.585s] Level 1:colcon.colcon_core.environment:checking '/home/lzy/sentry_ws/install/ros2_livox_simulation' for CMake config files
+[48.585s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros2_livox_simulation', 'cmake_prefix_path')
+[48.586s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lzy/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/hook/cmake_prefix_path.ps1'
+[48.589s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lzy/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/hook/cmake_prefix_path.dsv'
+[48.590s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lzy/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/hook/cmake_prefix_path.sh'
+[48.592s] Level 1:colcon.colcon_core.environment:checking '/home/lzy/sentry_ws/install/ros2_livox_simulation/lib'
+[48.593s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros2_livox_simulation', 'ld_library_path_lib')
+[48.594s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lzy/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/hook/ld_library_path_lib.ps1'
+[48.595s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lzy/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/hook/ld_library_path_lib.dsv'
+[48.596s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lzy/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/hook/ld_library_path_lib.sh'
+[48.596s] Level 1:colcon.colcon_core.environment:checking '/home/lzy/sentry_ws/install/ros2_livox_simulation/bin'
+[48.597s] Level 1:colcon.colcon_core.environment:checking '/home/lzy/sentry_ws/install/ros2_livox_simulation/lib/pkgconfig/ros2_livox_simulation.pc'
+[48.597s] Level 1:colcon.colcon_core.environment:checking '/home/lzy/sentry_ws/install/ros2_livox_simulation/lib/python3.10/site-packages'
+[48.598s] Level 1:colcon.colcon_core.environment:checking '/home/lzy/sentry_ws/install/ros2_livox_simulation/bin'
+[48.599s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzy/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/package.ps1'
+[48.601s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lzy/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/package.dsv'
+[48.602s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzy/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/package.sh'
+[48.604s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzy/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/package.bash'
+[48.606s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzy/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/package.zsh'
+[48.608s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lzy/sentry_ws/install/ros2_livox_simulation/share/colcon-core/packages/ros2_livox_simulation)
+[48.609s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros2_livox_simulation)
+[48.609s] Level 1:colcon.colcon_core.environment:checking '/home/lzy/sentry_ws/install/ros2_livox_simulation' for CMake module files
+[48.610s] Level 1:colcon.colcon_core.environment:checking '/home/lzy/sentry_ws/install/ros2_livox_simulation' for CMake config files
+[48.611s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros2_livox_simulation', 'cmake_prefix_path')
+[48.611s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lzy/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/hook/cmake_prefix_path.ps1'
+[48.613s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lzy/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/hook/cmake_prefix_path.dsv'
+[48.614s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lzy/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/hook/cmake_prefix_path.sh'
+[48.615s] Level 1:colcon.colcon_core.environment:checking '/home/lzy/sentry_ws/install/ros2_livox_simulation/lib'
+[48.615s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros2_livox_simulation', 'ld_library_path_lib')
+[48.616s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lzy/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/hook/ld_library_path_lib.ps1'
+[48.619s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lzy/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/hook/ld_library_path_lib.dsv'
+[48.622s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lzy/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/hook/ld_library_path_lib.sh'
+[48.625s] Level 1:colcon.colcon_core.environment:checking '/home/lzy/sentry_ws/install/ros2_livox_simulation/bin'
+[48.625s] Level 1:colcon.colcon_core.environment:checking '/home/lzy/sentry_ws/install/ros2_livox_simulation/lib/pkgconfig/ros2_livox_simulation.pc'
+[48.626s] Level 1:colcon.colcon_core.environment:checking '/home/lzy/sentry_ws/install/ros2_livox_simulation/lib/python3.10/site-packages'
+[48.627s] Level 1:colcon.colcon_core.environment:checking '/home/lzy/sentry_ws/install/ros2_livox_simulation/bin'
+[48.629s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzy/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/package.ps1'
+[48.634s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lzy/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/package.dsv'
+[48.637s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzy/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/package.sh'
+[48.641s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzy/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/package.bash'
+[48.643s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzy/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/package.zsh'
+[48.646s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lzy/sentry_ws/install/ros2_livox_simulation/share/colcon-core/packages/ros2_livox_simulation)
+[48.649s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/lzy/sentry_ws/src/DEUS_simulation' with build type 'ament_cmake'
+[48.651s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/lzy/sentry_ws/src/DEUS_simulation'
+[48.653s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[48.654s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[48.707s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lzy/sentry_ws/build/deus_simulation': AMENT_PREFIX_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation:/opt/ros/humble LD_LIBRARY_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /home/lzy/sentry_ws/src/DEUS_simulation -DCMAKE_INSTALL_PREFIX=/home/lzy/sentry_ws/install/deus_simulation
+[49.180s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lzy/sentry_ws/build/deus_simulation' returned '0': AMENT_PREFIX_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation:/opt/ros/humble LD_LIBRARY_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /home/lzy/sentry_ws/src/DEUS_simulation -DCMAKE_INSTALL_PREFIX=/home/lzy/sentry_ws/install/deus_simulation
+[49.183s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lzy/sentry_ws/build/deus_simulation': AMENT_PREFIX_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation:/opt/ros/humble LD_LIBRARY_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/lzy/sentry_ws/build/deus_simulation -- -j8 -l8
+[49.252s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lzy/sentry_ws/build/deus_simulation' returned '0': AMENT_PREFIX_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation:/opt/ros/humble LD_LIBRARY_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/lzy/sentry_ws/build/deus_simulation -- -j8 -l8
+[49.255s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lzy/sentry_ws/build/deus_simulation': AMENT_PREFIX_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation:/opt/ros/humble LD_LIBRARY_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/lzy/sentry_ws/build/deus_simulation
+[49.289s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(deus_simulation)
+[49.290s] Level 1:colcon.colcon_core.environment:checking '/home/lzy/sentry_ws/install/deus_simulation' for CMake module files
+[49.290s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lzy/sentry_ws/build/deus_simulation' returned '0': AMENT_PREFIX_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation:/opt/ros/humble LD_LIBRARY_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/lzy/sentry_ws/build/deus_simulation
+[49.291s] Level 1:colcon.colcon_core.environment:checking '/home/lzy/sentry_ws/install/deus_simulation' for CMake config files
+[49.292s] Level 1:colcon.colcon_core.shell:create_environment_hook('deus_simulation', 'cmake_prefix_path')
+[49.292s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/hook/cmake_prefix_path.ps1'
+[49.294s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/hook/cmake_prefix_path.dsv'
+[49.295s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/hook/cmake_prefix_path.sh'
+[49.296s] Level 1:colcon.colcon_core.environment:checking '/home/lzy/sentry_ws/install/deus_simulation/bin'
+[49.296s] Level 1:colcon.colcon_core.environment:checking '/home/lzy/sentry_ws/install/deus_simulation/lib/pkgconfig/deus_simulation.pc'
+[49.296s] Level 1:colcon.colcon_core.environment:checking '/home/lzy/sentry_ws/install/deus_simulation/lib/python3.10/site-packages'
+[49.297s] Level 1:colcon.colcon_core.environment:checking '/home/lzy/sentry_ws/install/deus_simulation/bin'
+[49.297s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/package.ps1'
+[49.298s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/package.dsv'
+[49.299s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/package.sh'
+[49.300s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/package.bash'
+[49.301s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/package.zsh'
+[49.302s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lzy/sentry_ws/install/deus_simulation/share/colcon-core/packages/deus_simulation)
+[49.303s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(deus_simulation)
+[49.303s] Level 1:colcon.colcon_core.environment:checking '/home/lzy/sentry_ws/install/deus_simulation' for CMake module files
+[49.304s] Level 1:colcon.colcon_core.environment:checking '/home/lzy/sentry_ws/install/deus_simulation' for CMake config files
+[49.305s] Level 1:colcon.colcon_core.shell:create_environment_hook('deus_simulation', 'cmake_prefix_path')
+[49.305s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/hook/cmake_prefix_path.ps1'
+[49.306s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/hook/cmake_prefix_path.dsv'
+[49.307s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/hook/cmake_prefix_path.sh'
+[49.308s] Level 1:colcon.colcon_core.environment:checking '/home/lzy/sentry_ws/install/deus_simulation/bin'
+[49.308s] Level 1:colcon.colcon_core.environment:checking '/home/lzy/sentry_ws/install/deus_simulation/lib/pkgconfig/deus_simulation.pc'
+[49.309s] Level 1:colcon.colcon_core.environment:checking '/home/lzy/sentry_ws/install/deus_simulation/lib/python3.10/site-packages'
+[49.309s] Level 1:colcon.colcon_core.environment:checking '/home/lzy/sentry_ws/install/deus_simulation/bin'
+[49.310s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/package.ps1'
+[49.311s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/package.dsv'
+[49.311s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/package.sh'
+[49.312s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/package.bash'
+[49.313s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/package.zsh'
+[49.314s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lzy/sentry_ws/install/deus_simulation/share/colcon-core/packages/deus_simulation)
+[49.315s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[49.315s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[49.315s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[49.316s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[49.325s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[49.325s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[49.325s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[49.350s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[49.350s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/lzy/sentry_ws/install/local_setup.ps1'
+[49.352s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/lzy/sentry_ws/install/_local_setup_util_ps1.py'
+[49.354s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/lzy/sentry_ws/install/setup.ps1'
+[49.356s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/lzy/sentry_ws/install/local_setup.sh'
+[49.357s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/lzy/sentry_ws/install/_local_setup_util_sh.py'
+[49.359s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/lzy/sentry_ws/install/setup.sh'
+[49.361s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/lzy/sentry_ws/install/local_setup.bash'
+[49.362s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/lzy/sentry_ws/install/setup.bash'
+[49.363s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/lzy/sentry_ws/install/local_setup.zsh'
+[49.364s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/lzy/sentry_ws/install/setup.zsh'

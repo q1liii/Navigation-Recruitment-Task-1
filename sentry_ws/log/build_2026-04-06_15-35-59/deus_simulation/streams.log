@@ -1,0 +1,52 @@
+[0.027s] Invoking command in '/home/lzy/sentry_ws/build/deus_simulation': AMENT_PREFIX_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation:/home/lzy/sentry_ws/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation:/home/lzy/sentry_ws/install/livox_ros_driver2:/opt/ros/humble LD_LIBRARY_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation/lib:/home/lzy/sentry_ws/install/livox_ros_driver2/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lzy/sentry_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/lzy/sentry_ws/src/DEUS_simulation -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DCMAKE_INSTALL_PREFIX=/home/lzy/sentry_ws/install/deus_simulation
+[0.140s] -- The C compiler identification is GNU 11.4.0
+[0.259s] -- The CXX compiler identification is GNU 11.4.0
+[0.275s] -- Detecting C compiler ABI info
+[0.440s] -- Detecting C compiler ABI info - done
+[0.465s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.466s] -- Detecting C compile features
+[0.467s] -- Detecting C compile features - done
+[0.473s] -- Detecting CXX compiler ABI info
+[0.659s] -- Detecting CXX compiler ABI info - done
+[0.677s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.678s] -- Detecting CXX compile features
+[0.678s] -- Detecting CXX compile features - done
+[0.684s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.027s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.197s] -- Found ros2_livox_simulation: 0.0.0 (/home/lzy/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/cmake)
+[1.347s] -- Configuring done
+[1.354s] -- Generating done
+[1.355s] [33mCMake Warning:
+[1.355s]   Manually-specified variables were not used by the project:
+[1.356s] 
+[1.356s]     HUMBLE_ROS
+[1.356s]     ROS_EDITION
+[1.356s] 
+[1.356s] [0m
+[1.358s] -- Build files have been written to: /home/lzy/sentry_ws/build/deus_simulation
+[1.368s] Invoked command in '/home/lzy/sentry_ws/build/deus_simulation' returned '0': AMENT_PREFIX_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation:/home/lzy/sentry_ws/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation:/home/lzy/sentry_ws/install/livox_ros_driver2:/opt/ros/humble LD_LIBRARY_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation/lib:/home/lzy/sentry_ws/install/livox_ros_driver2/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lzy/sentry_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/lzy/sentry_ws/src/DEUS_simulation -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DCMAKE_INSTALL_PREFIX=/home/lzy/sentry_ws/install/deus_simulation
+[1.371s] Invoking command in '/home/lzy/sentry_ws/build/deus_simulation': AMENT_PREFIX_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation:/home/lzy/sentry_ws/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation:/home/lzy/sentry_ws/install/livox_ros_driver2:/opt/ros/humble LD_LIBRARY_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation/lib:/home/lzy/sentry_ws/install/livox_ros_driver2/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lzy/sentry_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lzy/sentry_ws/build/deus_simulation -- -j8 -l8
+[1.500s] Invoked command in '/home/lzy/sentry_ws/build/deus_simulation' returned '0': AMENT_PREFIX_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation:/home/lzy/sentry_ws/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation:/home/lzy/sentry_ws/install/livox_ros_driver2:/opt/ros/humble LD_LIBRARY_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation/lib:/home/lzy/sentry_ws/install/livox_ros_driver2/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lzy/sentry_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lzy/sentry_ws/build/deus_simulation -- -j8 -l8
+[1.503s] Invoking command in '/home/lzy/sentry_ws/build/deus_simulation': AMENT_PREFIX_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation:/home/lzy/sentry_ws/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation:/home/lzy/sentry_ws/install/livox_ros_driver2:/opt/ros/humble LD_LIBRARY_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation/lib:/home/lzy/sentry_ws/install/livox_ros_driver2/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lzy/sentry_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/lzy/sentry_ws/build/deus_simulation
+[1.519s] -- Install configuration: ""
+[1.520s] -- Installing: /home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/launch
+[1.521s] -- Installing: /home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/launch/1.launch.py
+[1.521s] -- Installing: /home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/urdf
+[1.523s] -- Installing: /home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/urdf/sentry_bot.urdf
+[1.524s] -- Installing: /home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/urdf/sentry_bot.xacro
+[1.525s] -- Installing: /home/lzy/sentry_ws/install/deus_simulation/share/ament_index/resource_index/package_run_dependencies/deus_simulation
+[1.526s] -- Installing: /home/lzy/sentry_ws/install/deus_simulation/share/ament_index/resource_index/parent_prefix_path/deus_simulation
+[1.526s] -- Installing: /home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/environment/ament_prefix_path.sh
+[1.527s] -- Installing: /home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/environment/ament_prefix_path.dsv
+[1.528s] -- Installing: /home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/environment/path.sh
+[1.528s] -- Installing: /home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/environment/path.dsv
+[1.529s] -- Installing: /home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/local_setup.bash
+[1.529s] -- Installing: /home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/local_setup.sh
+[1.531s] -- Installing: /home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/local_setup.zsh
+[1.532s] -- Installing: /home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/local_setup.dsv
+[1.532s] -- Installing: /home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/package.dsv
+[1.533s] -- Installing: /home/lzy/sentry_ws/install/deus_simulation/share/ament_index/resource_index/packages/deus_simulation
+[1.533s] -- Installing: /home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/cmake/deus_simulationConfig.cmake
+[1.533s] -- Installing: /home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/cmake/deus_simulationConfig-version.cmake
+[1.533s] -- Installing: /home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/package.xml
+[1.537s] Invoked command in '/home/lzy/sentry_ws/build/deus_simulation' returned '0': AMENT_PREFIX_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation:/home/lzy/sentry_ws/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation:/home/lzy/sentry_ws/install/livox_ros_driver2:/opt/ros/humble LD_LIBRARY_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation/lib:/home/lzy/sentry_ws/install/livox_ros_driver2/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lzy/sentry_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/lzy/sentry_ws/build/deus_simulation

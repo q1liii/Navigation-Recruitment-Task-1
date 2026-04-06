@@ -1,0 +1,26 @@
+[0.014s] Invoking command in '/home/lzy/sentry_ws/build/deus_simulation': AMENT_PREFIX_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation:/opt/ros/humble LD_LIBRARY_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/lzy/sentry_ws/build/deus_simulation -- -j8 -l8
+[0.113s] Invoked command in '/home/lzy/sentry_ws/build/deus_simulation' returned '0': AMENT_PREFIX_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation:/opt/ros/humble LD_LIBRARY_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/lzy/sentry_ws/build/deus_simulation -- -j8 -l8
+[0.114s] Invoking command in '/home/lzy/sentry_ws/build/deus_simulation': AMENT_PREFIX_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation:/opt/ros/humble LD_LIBRARY_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/lzy/sentry_ws/build/deus_simulation
+[0.129s] -- Install configuration: ""
+[0.129s] -- Up-to-date: /home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/launch
+[0.130s] -- Up-to-date: /home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/launch/1.launch.py
+[0.130s] -- Installing: /home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/launch/model.launch.py
+[0.130s] -- Up-to-date: /home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/urdf
+[0.131s] -- Up-to-date: /home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/urdf/sentry_bot.urdf
+[0.131s] -- Installing: /home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/urdf/sentry_bot.xacro
+[0.132s] -- Up-to-date: /home/lzy/sentry_ws/install/deus_simulation/share/ament_index/resource_index/package_run_dependencies/deus_simulation
+[0.132s] -- Up-to-date: /home/lzy/sentry_ws/install/deus_simulation/share/ament_index/resource_index/parent_prefix_path/deus_simulation
+[0.132s] -- Up-to-date: /home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/environment/ament_prefix_path.sh
+[0.132s] -- Up-to-date: /home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/environment/ament_prefix_path.dsv
+[0.132s] -- Up-to-date: /home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/environment/path.sh
+[0.132s] -- Up-to-date: /home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/environment/path.dsv
+[0.133s] -- Up-to-date: /home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/local_setup.bash
+[0.133s] -- Up-to-date: /home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/local_setup.sh
+[0.133s] -- Up-to-date: /home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/local_setup.zsh
+[0.133s] -- Up-to-date: /home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/local_setup.dsv
+[0.133s] -- Installing: /home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/package.dsv
+[0.133s] -- Up-to-date: /home/lzy/sentry_ws/install/deus_simulation/share/ament_index/resource_index/packages/deus_simulation
+[0.133s] -- Up-to-date: /home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/cmake/deus_simulationConfig.cmake
+[0.133s] -- Up-to-date: /home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/cmake/deus_simulationConfig-version.cmake
+[0.134s] -- Up-to-date: /home/lzy/sentry_ws/install/deus_simulation/share/deus_simulation/package.xml
+[0.136s] Invoked command in '/home/lzy/sentry_ws/build/deus_simulation' returned '0': AMENT_PREFIX_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation:/opt/ros/humble LD_LIBRARY_PATH=/home/lzy/sentry_ws/install/ros2_livox_simulation/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/lzy/sentry_ws/build/deus_simulation

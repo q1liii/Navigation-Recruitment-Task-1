@@ -1,0 +1,3 @@
+Invoking command in '/home/lzy/sentry_ws/build/DEUS_simulation': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/lzy/sentry_ws/src/DEUS_simulation -DCMAKE_INSTALL_PREFIX=/home/lzy/sentry_ws/install/DEUS_simulation
+Invoked command in '/home/lzy/sentry_ws/build/DEUS_simulation' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/lzy/sentry_ws/src/DEUS_simulation -DCMAKE_INSTALL_PREFIX=/home/lzy/sentry_ws/install/DEUS_simulation
+Invoking command in '/home/lzy/sentry_ws/build/DEUS_simulation': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/lzy/sentry_ws/build/DEUS_simulation -- -j8 -l8
