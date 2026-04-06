@@ -8,6 +8,8 @@ install(DIRECTORY
   launch
   urdf
   xacro
+  worlds
+  models
   DESTINATION share/${PROJECT_NAME}
 )
 

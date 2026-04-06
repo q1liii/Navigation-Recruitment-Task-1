@@ -13,7 +13,7 @@ def generate_launch_description():
     livox_pkg_path = get_package_share_directory('ros2_livox_simulation')
     
     # 2. 处理 Xacro 文件
-    xacro_file = os.path.join(pkg_path, 'urdf', 'sentry_bot.xacro')
+    xacro_file = os.path.join(pkg_path, 'xacro', 'sentry_bot.xacro')
     robot_description_config = xacro.process_file(xacro_file).toxml()
 
     # 3. 环境变量设置 (虚拟机防崩溃 & 插件加载)

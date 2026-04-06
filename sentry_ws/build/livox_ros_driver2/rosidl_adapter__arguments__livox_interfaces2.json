@@ -1,7 +1,7 @@
 {
   "package_name": "livox_ros_driver2",
   "non_idl_tuples": [
-    "/home/lzy/sentry_ws/src/livox_ros_driver2:msg/CustomPoint.msg",
-    "/home/lzy/sentry_ws/src/livox_ros_driver2:msg/CustomMsg.msg"
+    "/home/lzy/deus_simulation/sentry_ws/src/livox_ros_driver2:msg/CustomPoint.msg",
+    "/home/lzy/deus_simulation/sentry_ws/src/livox_ros_driver2:msg/CustomMsg.msg"
   ]
 }

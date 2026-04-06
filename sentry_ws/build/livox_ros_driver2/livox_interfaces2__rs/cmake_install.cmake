@@ -1,8 +1,8 @@
-# Install script for directory: /home/lzy/sentry_ws/build/livox_ros_driver2/livox_interfaces2__rs
+# Install script for directory: /home/lzy/deus_simulation/sentry_ws/build/livox_ros_driver2/livox_interfaces2__rs
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "/home/lzy/sentry_ws/install/livox_ros_driver2")
+  set(CMAKE_INSTALL_PREFIX "/home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 

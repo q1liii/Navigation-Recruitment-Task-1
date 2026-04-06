@@ -9,7 +9,7 @@ import xacro
 def generate_launch_description():
     # 1. 指定包名和文件路径
     pkg_name = 'deus_simulation' # 如果你没改名，这里记得写成 DEUS_simulation
-    xacro_file = 'urdf/sentry_bot.xacro'
+    xacro_file = 'xacro/sentry_bot.xacro'
 
     # 2. 获取路径并解析 Xacro
     pkg_path = get_package_share_directory(pkg_name)

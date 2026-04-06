@@ -1,0 +1,48 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Found ros2_livox_simulation: 0.0.0 (/home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/cmake)
+-- Configuring done
+-- Generating done
+[33mCMake Warning:
+  Manually-specified variables were not used by the project:
+
+    HUMBLE_ROS
+    ROS_EDITION
+
+[0m
+-- Build files have been written to: /home/lzy/deus_simulation/sentry_ws/build/deus_simulation
+-- Install configuration: ""
+-- Installing: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/launch
+-- Installing: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/launch/1.launch.py
+-- Installing: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/launch/model.launch.py
+-- Installing: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/urdf
+-- Installing: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/urdf/sentry_bot.urdf
+-- Installing: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/xacro
+-- Installing: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/xacro/sentry_bot.xacro
+-- Installing: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/ament_index/resource_index/package_run_dependencies/deus_simulation
+-- Installing: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/ament_index/resource_index/parent_prefix_path/deus_simulation
+-- Installing: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/environment/ament_prefix_path.sh
+-- Installing: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/environment/ament_prefix_path.dsv
+-- Installing: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/environment/path.sh
+-- Installing: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/environment/path.dsv
+-- Installing: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/local_setup.bash
+-- Installing: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/local_setup.sh
+-- Installing: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/local_setup.zsh
+-- Installing: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/local_setup.dsv
+-- Installing: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/package.dsv
+-- Installing: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/ament_index/resource_index/packages/deus_simulation
+-- Installing: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/cmake/deus_simulationConfig.cmake
+-- Installing: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/cmake/deus_simulationConfig-version.cmake
+-- Installing: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/package.xml

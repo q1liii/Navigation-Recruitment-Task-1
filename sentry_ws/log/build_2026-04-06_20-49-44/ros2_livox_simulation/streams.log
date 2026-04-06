@@ -1,0 +1,51 @@
+[0.010s] Invoking command in '/home/lzy/deus_simulation/sentry_ws/build/ros2_livox_simulation': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/lzy/deus_simulation/sentry_ws/src/livox_laser_simulation_ros2-main -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DCMAKE_INSTALL_PREFIX=/home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation
+[0.188s] -- The C compiler identification is GNU 11.4.0
+[0.902s] -- The CXX compiler identification is GNU 11.4.0
+[1.564s] -- Detecting C compiler ABI info
+[1.720s] -- Detecting C compiler ABI info - done
+[1.724s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.726s] -- Detecting C compile features
+[1.726s] -- Detecting C compile features - done
+[1.729s] -- Detecting CXX compiler ABI info
+[1.936s] -- Detecting CXX compiler ABI info - done
+[1.940s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.940s] -- Detecting CXX compile features
+[1.941s] -- Detecting CXX compile features - done
+[1.949s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.044s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.112s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[2.345s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.349s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.358s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.370s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.383s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.423s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[2.426s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[4.420s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[6.683s] -- Found FastRTPS: /opt/ros/humble/include  
+[10.732s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[10.745s] -- Looking for pthread.h
+[10.898s] -- Looking for pthread.h - found
+[10.899s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[11.074s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[11.074s] -- Found Threads: TRUE  
+[13.124s] [31mCMake Error at CMakeLists.txt:22 (find_package):
+[13.124s]   By not providing "Findgazebo_dev.cmake" in CMAKE_MODULE_PATH this project
+[13.124s]   has asked CMake to find a package configuration file provided by
+[13.124s]   "gazebo_dev", but CMake did not find one.
+[13.124s] 
+[13.124s]   Could not find a package configuration file provided by "gazebo_dev" with
+[13.124s]   any of the following names:
+[13.124s] 
+[13.124s]     gazebo_devConfig.cmake
+[13.124s]     gazebo_dev-config.cmake
+[13.124s] 
+[13.124s]   Add the installation prefix of "gazebo_dev" to CMAKE_PREFIX_PATH or set
+[13.124s]   "gazebo_dev_DIR" to a directory containing one of the above files.  If
+[13.124s]   "gazebo_dev" provides a separate development package or SDK, be sure it has
+[13.124s]   been installed.
+[13.124s] 
+[13.124s] [0m
+[13.125s] -- Configuring incomplete, errors occurred!
+[13.125s] See also "/home/lzy/deus_simulation/sentry_ws/build/ros2_livox_simulation/CMakeFiles/CMakeOutput.log".
+[13.130s] Invoked command in '/home/lzy/deus_simulation/sentry_ws/build/ros2_livox_simulation' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/lzy/deus_simulation/sentry_ws/src/livox_laser_simulation_ros2-main -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DCMAKE_INSTALL_PREFIX=/home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation

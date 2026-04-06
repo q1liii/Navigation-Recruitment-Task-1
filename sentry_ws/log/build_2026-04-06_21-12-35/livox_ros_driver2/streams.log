@@ -1,0 +1,370 @@
+[0.007s] Invoking command in '/home/lzy/deus_simulation/sentry_ws/build/livox_ros_driver2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/lzy/deus_simulation/sentry_ws/src/livox_ros_driver2 -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DCMAKE_INSTALL_PREFIX=/home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2
+[0.212s] -- The C compiler identification is GNU 11.4.0
+[1.292s] -- The CXX compiler identification is GNU 11.4.0
+[2.117s] -- Detecting C compiler ABI info
+[2.344s] -- Detecting C compiler ABI info - done
+[2.348s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.348s] -- Detecting C compile features
+[2.348s] -- Detecting C compile features - done
+[2.350s] -- Detecting CXX compiler ABI info
+[2.516s] -- Detecting CXX compiler ABI info - done
+[2.521s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.521s] -- Detecting CXX compile features
+[2.521s] -- Detecting CXX compile features - done
+[2.522s] -- livox_ros_driver2 version: 1.2.4
+[2.526s] -- Found ament_cmake_auto: 1.3.14 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[2.613s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.704s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.707s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.907s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.950s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[2.951s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[5.147s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[7.522s] -- Found FastRTPS: /opt/ros/humble/include  
+[11.932s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[11.936s] -- Looking for pthread.h
+[12.140s] -- Looking for pthread.h - found
+[12.141s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[12.439s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[12.440s] -- Found Threads: TRUE  
+[12.524s] -- Checking for module 'eigen3'
+[12.530s] --   Found eigen3, version 3.4.0
+[12.549s] -- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") 
+[12.549s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[14.453s] -- Checking for module 'flann'
+[14.463s] --   Found flann, version 1.9.1
+[15.125s] -- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  
+[15.126s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[22.415s] -- Checking for module 'libusb-1.0'
+[22.423s] --   Found libusb-1.0, version 1.0.25
+[22.551s] -- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  
+[22.554s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[22.867s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[26.152s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[26.155s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[26.158s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[29.862s] -- Found Qhull version 8.0.2
+[33.255s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[36.666s] -- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  
+[36.666s] -- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  
+[36.667s] -- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  
+[36.667s] -- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  
+[36.668s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  
+[36.668s] -- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  
+[36.669s] -- Found PCL_2D: /usr/include/pcl-1.12  
+[36.669s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.12  
+[36.669s] -- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  
+[36.670s] -- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  
+[36.671s] -- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  
+[36.671s] -- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  
+[36.672s] -- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  
+[36.673s] -- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  
+[36.673s] -- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  
+[36.674s] -- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  
+[36.674s] -- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  
+[36.675s] -- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  
+[36.675s] -- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  
+[36.676s] -- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  
+[36.676s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  
+[36.676s] -- Found PCL_MODELER: /usr/include/pcl-1.12  
+[36.679s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  
+[36.679s] -- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  
+[36.680s] -- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  
+[43.272s] -- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") 
+[43.273s] -- Checking for module 'apr-1'
+[43.274s] --   No package 'apr-1' found
+[43.404s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[43.536s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[43.707s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[43.999s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[44.002s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[44.557s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[44.557s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[44.557s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[44.557s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[44.569s] -- Found PythonExtra: .so  
+[44.970s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[45.001s] -- Added test 'copyright' to check source files copyright and LICENSE
+[45.004s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[45.004s] -- Configured cppcheck include dirs: /home/lzy/deus_simulation/sentry_ws/src/livox_ros_driver2/3rdparty;/home/lzy/deus_simulation/sentry_ws/src/livox_ros_driver2/src
+[45.004s] -- Configured cppcheck exclude dirs and/or files: 
+[45.007s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[45.007s] -- Configured cpplint exclude dirs and/or files: 
+[45.008s] -- Added test 'flake8' to check Python code syntax and style conventions
+[45.010s] -- Added test 'lint_cmake' to check CMake code style
+[45.010s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[45.013s] -- Added test 'uncrustify' to check C / C++ code style
+[45.013s] -- Configured uncrustify additional arguments: 
+[45.014s] -- Added test 'xmllint' to check XML markup files
+[45.017s] -- Configuring done
+[45.101s] -- Generating done
+[45.113s] -- Build files have been written to: /home/lzy/deus_simulation/sentry_ws/build/livox_ros_driver2
+[45.126s] Invoked command in '/home/lzy/deus_simulation/sentry_ws/build/livox_ros_driver2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/lzy/deus_simulation/sentry_ws/src/livox_ros_driver2 -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DCMAKE_INSTALL_PREFIX=/home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2
+[45.126s] Invoking command in '/home/lzy/deus_simulation/sentry_ws/build/livox_ros_driver2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/lzy/deus_simulation/sentry_ws/build/livox_ros_driver2 -- -j20 -l20
+[45.152s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[45.158s] [  3%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[45.158s] [  5%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[45.158s] [  6%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2_node.dir/rclcpp_components/node_main_livox_ros_driver2_node.cpp.o[0m
+[45.162s] [  6%] Built target ament_cmake_python_copy_livox_ros_driver2
+[45.294s] running egg_info
+[45.295s] creating livox_ros_driver2.egg-info
+[45.295s] writing livox_ros_driver2.egg-info/PKG-INFO
+[45.295s] writing dependency_links to livox_ros_driver2.egg-info/dependency_links.txt
+[45.296s] writing top-level names to livox_ros_driver2.egg-info/top_level.txt
+[45.296s] writing manifest file 'livox_ros_driver2.egg-info/SOURCES.txt'
+[45.298s] reading manifest file 'livox_ros_driver2.egg-info/SOURCES.txt'
+[45.298s] writing manifest file 'livox_ros_driver2.egg-info/SOURCES.txt'
+[45.313s] [  6%] Built target ament_cmake_python_build_livox_ros_driver2_egg
+[45.372s] [  6%] Built target livox_interfaces2__rs
+[45.397s] [  6%] Built target livox_interfaces2__cpp
+[45.403s] [  8%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[45.403s] [ 12%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[45.403s] [ 12%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[45.410s] [ 15%] [32mBuilding C object CMakeFiles/livox_interfaces2__rosidl_generator_c.dir/rosidl_generator_c/livox_ros_driver2/msg/detail/custom_point__functions.c.o[0m
+[45.410s] [ 15%] [32mBuilding C object CMakeFiles/livox_interfaces2__rosidl_generator_c.dir/rosidl_generator_c/livox_ros_driver2/msg/detail/custom_msg__functions.c.o[0m
+[45.443s] [ 17%] [32m[1mLinking C shared library liblivox_ros_driver2__rosidl_generator_c.so[0m
+[45.645s] [ 20%] [32mBuilding CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/livox_ros_driver2/msg/detail/custom_point__type_support.cpp.o[0m
+[45.645s] [ 20%] [32mBuilding CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/livox_ros_driver2/msg/detail/custom_msg__type_support.cpp.o[0m
+[45.648s] [ 24%] [32mBuilding CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/livox_ros_driver2/msg/detail/dds_fastrtps/custom_point__type_support.cpp.o[0m
+[45.648s] [ 24%] [32mBuilding CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/livox_ros_driver2/msg/detail/dds_fastrtps/custom_msg__type_support.cpp.o[0m
+[45.654s] [ 27%] [32mBuilding CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/livox_ros_driver2/msg/custom_point__type_support.cpp.o[0m
+[45.655s] [ 27%] [32mBuilding CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/livox_ros_driver2/msg/custom_msg__type_support.cpp.o[0m
+[45.676s] [ 27%] Built target livox_interfaces2__rosidl_generator_c
+[45.686s] [ 29%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[45.686s] [ 31%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[45.687s] [ 32%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[45.909s] [ 34%] [32m[1mLinking CXX shared library liblivox_ros_driver2__rosidl_typesupport_cpp.so[0m
+[46.017s] [ 36%] [32m[1mLinking CXX shared library liblivox_ros_driver2__rosidl_typesupport_fastrtps_cpp.so[0m
+[46.033s] [ 37%] [32mBuilding CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_c.dir/rosidl_typesupport_c/livox_ros_driver2/msg/custom_msg__type_support.cpp.o[0m
+[46.034s] [ 41%] [32mBuilding CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_c.dir/rosidl_typesupport_c/livox_ros_driver2/msg/custom_point__type_support.cpp.o[0m
+[46.034s] [ 41%] [32m[1mLinking CXX shared library liblivox_ros_driver2__rosidl_typesupport_introspection_cpp.so[0m
+[46.043s] [ 43%] [32mBuilding CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/livox_ros_driver2/msg/detail/custom_point__type_support_c.cpp.o[0m
+[46.043s] [ 44%] [32mBuilding CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/livox_ros_driver2/msg/detail/custom_msg__type_support_c.cpp.o[0m
+[46.044s] [ 46%] [32mBuilding C object CMakeFiles/livox_interfaces2__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/livox_ros_driver2/msg/detail/custom_msg__type_support.c.o[0m
+[46.045s] [ 48%] [32mBuilding C object CMakeFiles/livox_interfaces2__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/livox_ros_driver2/msg/detail/custom_point__type_support.c.o[0m
+[46.060s] [ 50%] [32m[1mLinking CXX shared library liblivox_ros_driver2__rosidl_typesupport_c.so[0m
+[46.075s] [ 51%] [32m[1mLinking C shared library liblivox_ros_driver2__rosidl_typesupport_introspection_c.so[0m
+[46.145s] [ 51%] Built target livox_interfaces2__rosidl_typesupport_cpp
+[46.163s] [ 56%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/livox_ros_driver2.cpp.o[0m
+[46.163s] [ 56%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/driver_node.cpp.o[0m
+[46.163s] [ 56%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/lddc.cpp.o[0m
+[46.164s] [ 58%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/lds.cpp.o[0m
+[46.164s] [ 60%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/comm/comm.cpp.o[0m
+[46.164s] [ 62%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/comm/lidar_imu_data_queue.cpp.o[0m
+[46.166s] [ 63%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/lds_lidar.cpp.o[0m
+[46.166s] [ 65%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/parse_cfg_file/parse_cfg_file.cpp.o[0m
+[46.167s] [ 67%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/comm/ldq.cpp.o[0m
+[46.167s] [ 68%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/comm/cache_index.cpp.o[0m
+[46.167s] [ 72%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/comm/pub_handler.cpp.o[0m
+[46.167s] [ 70%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/comm/semaphore.cpp.o[0m
+[46.175s] [ 74%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/parse_cfg_file/parse_livox_lidar_cfg.cpp.o[0m
+[46.326s] [ 74%] Built target livox_interfaces2__rosidl_typesupport_introspection_c
+[46.330s] [ 74%] Built target livox_interfaces2__rosidl_typesupport_fastrtps_cpp
+[46.339s] [ 75%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/call_back/lidar_common_callback.cpp.o[0m
+[46.341s] [ 75%] Built target livox_interfaces2__rosidl_typesupport_c
+[46.341s] [ 77%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/call_back/livox_lidar_callback.cpp.o[0m
+[46.344s] [ 77%] Built target livox_interfaces2__rosidl_typesupport_introspection_cpp
+[46.366s] [ 79%] [32m[1mLinking CXX shared library liblivox_ros_driver2__rosidl_typesupport_fastrtps_c.so[0m
+[46.741s] [ 79%] Built target livox_interfaces2__rosidl_typesupport_fastrtps_c
+[46.768s] [ 79%] Built target livox_interfaces2
+[46.796s] [ 81%] [34m[1mGenerating Python code for ROS interfaces[0m
+[47.352s] [ 81%] Built target livox_interfaces2__py
+[47.366s] [ 82%] [32mBuilding C object CMakeFiles/livox_interfaces2__rosidl_generator_py.dir/rosidl_generator_py/livox_ros_driver2/msg/_custom_point_s.c.o[0m
+[47.369s] [ 84%] [32mBuilding C object CMakeFiles/livox_interfaces2__rosidl_generator_py.dir/rosidl_generator_py/livox_ros_driver2/msg/_custom_msg_s.c.o[0m
+[47.469s] [ 86%] [32m[1mLinking C shared library rosidl_generator_py/livox_ros_driver2/liblivox_interfaces2__rosidl_generator_py.so[0m
+[47.714s] [ 86%] Built target livox_interfaces2__rosidl_generator_py
+[47.729s] [ 87%] [32mBuilding C object CMakeFiles/livox_ros_driver2__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/livox_ros_driver2/_livox_ros_driver2_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[47.730s] [ 89%] [32mBuilding C object CMakeFiles/livox_ros_driver2__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/livox_ros_driver2/_livox_ros_driver2_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[47.730s] [ 91%] [32mBuilding C object CMakeFiles/livox_ros_driver2__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/livox_ros_driver2/_livox_ros_driver2_s.ep.rosidl_typesupport_c.c.o[0m
+[47.799s] [ 93%] [32m[1mLinking C shared library rosidl_generator_py/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[47.799s] [ 94%] [32m[1mLinking C shared library rosidl_generator_py/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[47.801s] [ 96%] [32m[1mLinking C shared library rosidl_generator_py/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[47.963s] [ 96%] Built target livox_ros_driver2__rosidl_typesupport_introspection_c__pyext
+[47.963s] [ 96%] Built target livox_ros_driver2__rosidl_typesupport_c__pyext
+[47.964s] [ 96%] Built target livox_ros_driver2__rosidl_typesupport_fastrtps_c__pyext
+[48.205s] [ 98%] [32m[1mLinking CXX executable livox_ros_driver2_node[0m
+[48.472s] [ 98%] Built target livox_ros_driver2_node
+[52.068s] [100%] [32m[1mLinking CXX shared library liblivox_ros_driver2.so[0m
+[52.799s] [100%] Built target livox_ros_driver2
+[52.807s] Invoked command in '/home/lzy/deus_simulation/sentry_ws/build/livox_ros_driver2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/lzy/deus_simulation/sentry_ws/build/livox_ros_driver2 -- -j20 -l20
+[52.814s] Invoking command in '/home/lzy/deus_simulation/sentry_ws/build/livox_ros_driver2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/lzy/deus_simulation/sentry_ws/build/livox_ros_driver2
+[52.818s] -- Install configuration: ""
+[52.819s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/ament_index/resource_index/rosidl_interfaces/livox_ros_driver2
+[52.819s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2
+[52.819s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg
+[52.819s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/rosidl_generator_c__visibility_control.h
+[52.819s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail
+[52.819s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__functions.c
+[52.819s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__type_support.h
+[52.820s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__type_support.h
+[52.820s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__functions.c
+[52.820s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__struct.h
+[52.820s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__struct.h
+[52.820s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__functions.h
+[52.820s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__functions.h
+[52.820s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/custom_point.h
+[52.820s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/custom_msg.h
+[52.821s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/environment/library_path.sh
+[52.821s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/environment/library_path.dsv
+[52.821s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_generator_c.so
+[52.821s] -- Set runtime path of "/home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_generator_c.so" to ""
+[52.821s] -- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2
+[52.821s] -- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg
+[52.822s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[52.822s] -- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail
+[52.822s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__rosidl_typesupport_fastrtps_c.h
+[52.822s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__rosidl_typesupport_fastrtps_c.h
+[52.822s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_fastrtps_c.so
+[52.822s] -- Set runtime path of "/home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_fastrtps_c.so" to ""
+[52.822s] -- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2
+[52.822s] -- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg
+[52.823s] -- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail
+[52.823s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__rosidl_typesupport_introspection_c.h
+[52.823s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__rosidl_typesupport_introspection_c.h
+[52.823s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__type_support.c
+[52.823s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__type_support.c
+[52.823s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[52.823s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_introspection_c.so
+[52.823s] -- Set runtime path of "/home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_introspection_c.so" to ""
+[52.823s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_c.so
+[52.823s] -- Set runtime path of "/home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_c.so" to ""
+[52.823s] -- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2
+[52.824s] -- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg
+[52.824s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/custom_point.hpp
+[52.824s] -- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail
+[52.824s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__traits.hpp
+[52.824s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__builder.hpp
+[52.824s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__struct.hpp
+[52.824s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__type_support.hpp
+[52.824s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__builder.hpp
+[52.824s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__type_support.hpp
+[52.824s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__struct.hpp
+[52.824s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__traits.hpp
+[52.824s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/custom_msg.hpp
+[52.825s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/rosidl_generator_cpp__visibility_control.hpp
+[52.825s] -- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2
+[52.825s] -- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg
+[52.825s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[52.825s] -- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail
+[52.825s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__rosidl_typesupport_fastrtps_cpp.hpp
+[52.825s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/dds_fastrtps
+[52.825s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__rosidl_typesupport_fastrtps_cpp.hpp
+[52.825s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_fastrtps_cpp.so
+[52.826s] -- Set runtime path of "/home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_fastrtps_cpp.so" to ""
+[52.826s] -- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2
+[52.826s] -- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg
+[52.826s] -- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail
+[52.826s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__type_support.cpp
+[52.826s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__rosidl_typesupport_introspection_cpp.hpp
+[52.826s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__type_support.cpp
+[52.826s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__rosidl_typesupport_introspection_cpp.hpp
+[52.826s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_introspection_cpp.so
+[52.826s] -- Set runtime path of "/home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_introspection_cpp.so" to ""
+[52.826s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_cpp.so
+[52.826s] -- Set runtime path of "/home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_cpp.so" to ""
+[52.827s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/environment/pythonpath.sh
+[52.827s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/environment/pythonpath.dsv
+[52.827s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2-1.0.0-py3.10.egg-info
+[52.827s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2-1.0.0-py3.10.egg-info/PKG-INFO
+[52.827s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2-1.0.0-py3.10.egg-info/SOURCES.txt
+[52.828s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2-1.0.0-py3.10.egg-info/top_level.txt
+[52.828s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2-1.0.0-py3.10.egg-info/dependency_links.txt
+[52.828s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2
+[52.828s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/__init__.py
+[52.828s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/_livox_ros_driver2_s.ep.rosidl_typesupport_introspection_c.c
+[52.828s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/_livox_ros_driver2_s.ep.rosidl_typesupport_c.c
+[52.828s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[52.828s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg
+[52.828s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/__init__.py
+[52.828s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/_custom_msg.py
+[52.828s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/_custom_msg_s.c
+[52.829s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/_custom_point.py
+[52.829s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/_custom_point_s.c
+[52.829s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/liblivox_interfaces2__rosidl_generator_py.so
+[52.829s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[52.829s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[52.829s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/_livox_ros_driver2_s.ep.rosidl_typesupport_fastrtps_c.c
+[52.851s] Listing '/home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2'...
+[52.851s] Compiling '/home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/__init__.py'...
+[52.852s] Listing '/home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg'...
+[52.852s] Compiling '/home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/__init__.py'...
+[52.852s] Compiling '/home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/_custom_msg.py'...
+[52.852s] Compiling '/home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/_custom_point.py'...
+[52.855s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[52.855s] -- Set runtime path of "/home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[52.855s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[52.855s] -- Set runtime path of "/home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[52.855s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[52.856s] -- Set runtime path of "/home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[52.856s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/lib/liblivox_interfaces2__rosidl_generator_py.so
+[52.856s] -- Set runtime path of "/home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/lib/liblivox_interfaces2__rosidl_generator_py.so" to ""
+[52.856s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/ament_index/resource_index/rust_packages/livox_ros_driver2
+[52.856s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/rust
+[52.856s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/rust/src
+[52.856s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/rust/src/lib.rs
+[52.856s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/rust/src/msg
+[52.856s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/rust/src/msg/rmw.rs
+[52.856s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/rust/src/msg.rs
+[52.857s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/rust/Cargo.toml
+[52.857s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/rust/build.rs
+[52.857s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/msg/CustomPoint.idl
+[52.857s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/msg/CustomMsg.idl
+[52.857s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/msg/CustomPoint.msg
+[52.857s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/msg/CustomMsg.msg
+[52.858s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/lib/livox_ros_driver2/livox_ros_driver2_node
+[52.858s] -- Set runtime path of "/home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/lib/livox_ros_driver2/livox_ros_driver2_node" to ""
+[52.858s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/lib/liblivox_ros_driver2.so
+[52.860s] -- Set runtime path of "/home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/lib/liblivox_ros_driver2.so" to ""
+[52.861s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/config
+[52.861s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/config/mixed_HAP_MID360_config.json
+[52.861s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/config/display_point_cloud_ROS1.rviz
+[52.861s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/config/HAP_config.json
+[52.861s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/config/MID360_config.json
+[52.861s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/config/display_point_cloud_ROS2.rviz
+[52.861s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/launch_ROS2
+[52.861s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/launch_ROS2/rviz_HAP_launch.py
+[52.861s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/launch_ROS2/msg_HAP_launch.py
+[52.862s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/launch_ROS2/rviz_MID360_launch.py
+[52.862s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/launch_ROS2/rviz_mixed.py
+[52.862s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/launch_ROS2/msg_MID360_launch.py
+[52.862s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/ament_index/resource_index/package_run_dependencies/livox_ros_driver2
+[52.862s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/ament_index/resource_index/parent_prefix_path/livox_ros_driver2
+[52.862s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/environment/ament_prefix_path.sh
+[52.862s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/environment/ament_prefix_path.dsv
+[52.862s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/environment/path.sh
+[52.863s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/environment/path.dsv
+[52.863s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/local_setup.bash
+[52.863s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/local_setup.sh
+[52.863s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/local_setup.zsh
+[52.863s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/local_setup.dsv
+[52.863s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/package.dsv
+[52.863s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/ament_index/resource_index/packages/livox_ros_driver2
+[52.863s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/ament_index/resource_index/rclcpp_components/livox_ros_driver2
+[52.864s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_generator_cExport.cmake
+[52.864s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_generator_cExport-noconfig.cmake
+[52.864s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_typesupport_fastrtps_cExport.cmake
+[52.864s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[52.864s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_interfaces2__rosidl_typesupport_introspection_cExport.cmake
+[52.864s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_interfaces2__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[52.864s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_interfaces2__rosidl_typesupport_cExport.cmake
+[52.864s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_interfaces2__rosidl_typesupport_cExport-noconfig.cmake
+[52.864s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_generator_cppExport.cmake
+[52.865s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_typesupport_fastrtps_cppExport.cmake
+[52.865s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[52.865s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_interfaces2__rosidl_typesupport_introspection_cppExport.cmake
+[52.865s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_interfaces2__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[52.865s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_interfaces2__rosidl_typesupport_cppExport.cmake
+[52.865s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_interfaces2__rosidl_typesupport_cppExport-noconfig.cmake
+[52.865s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_generator_pyExport.cmake
+[52.865s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_generator_pyExport-noconfig.cmake
+[52.865s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/rosidl_cmake-extras.cmake
+[52.866s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/ament_cmake_export_dependencies-extras.cmake
+[52.866s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/ament_cmake_export_include_directories-extras.cmake
+[52.866s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/ament_cmake_export_libraries-extras.cmake
+[52.866s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/ament_cmake_export_targets-extras.cmake
+[52.866s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[52.866s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[52.866s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_ros_driver2Config.cmake
+[52.866s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_ros_driver2Config-version.cmake
+[52.866s] -- Installing: /home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/package.xml
+[52.868s] Invoked command in '/home/lzy/deus_simulation/sentry_ws/build/livox_ros_driver2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/lzy/deus_simulation/sentry_ws/build/livox_ros_driver2

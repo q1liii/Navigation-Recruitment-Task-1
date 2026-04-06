@@ -1,0 +1,1138 @@
+[0.000000] (-) TimerEvent: {}
+[0.000313] (ros2_livox_simulation) JobQueued: {'identifier': 'ros2_livox_simulation', 'dependencies': OrderedDict()}
+[0.000386] (deus_simulation) JobQueued: {'identifier': 'deus_simulation', 'dependencies': OrderedDict([('ros2_livox_simulation', '/home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation')])}
+[0.000405] (ros2_livox_simulation) JobStarted: {'identifier': 'ros2_livox_simulation'}
+[0.005093] (ros2_livox_simulation) JobProgress: {'identifier': 'ros2_livox_simulation', 'progress': 'cmake'}
+[0.006202] (ros2_livox_simulation) Command: {'cmd': ['/usr/bin/cmake', '/home/lzy/deus_simulation/sentry_ws/src/livox_laser_simulation_ros2-main', '-DCMAKE_INSTALL_PREFIX=/home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation'], 'cwd': '/home/lzy/deus_simulation/sentry_ws/build/ros2_livox_simulation', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7890'), ('no_proxy', '127.0.0.1,192.168.*,172.31.*,172.30.*,172.29.*,172.28.*,172.27.*,172.26.*,172.25.*,172.24.*,172.23.*,172.22.*,172.21.*,172.20.*,172.19.*,172.18.*,172.17.*,172.16.*,10.*,127.*,localhost,<local>'), ('USER', 'lzy'), ('GIT_ASKPASS', '/home/lzy/.vscode-server/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/lzy'), ('OLDPWD', '/home/lzy/deus_simulation/sentry_ws/src/livox_ros_driver2'), ('TERM_PROGRAM_VERSION', '1.114.0'), ('NO_PROXY', '127.0.0.1,192.168.*,172.31.*,172.30.*,172.29.*,172.28.*,172.27.*,172.26.*,172.25.*,172.24.*,172.23.*,172.22.*,172.21.*,172.20.*,172.19.*,172.18.*,172.17.*,172.16.*,10.*,127.*,localhost,<local>'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-1e0691d0-30c9-4ee3-ba88-152eae2cea82.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/lzy/.vscode-server/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/lzy/.vscode-server/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('WSL_DISTRO_NAME', 'Ubuntu_2204'), ('WAYLAND_DISPLAY', 'wayland-0'), ('https_proxy', 'http://127.0.0.1:7890'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'lzy'), ('NAME', 'hjhsnaozi'), ('WSL_INTEROP', '/run/WSL/702_interop'), ('http_proxy', 'http://127.0.0.1:7890'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/lzy/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/lzy/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/lzy/.vscode-server/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/bin/remote-cli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/d/vscode1/Microsoft VS Code:/mnt/d/cursor/resources/app/bin:/mnt/d/VMware/bin/:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.4/bin:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.4/libnvvp:/mnt/c/Program Files/Common Files/Oracle/Java/javapath:/mnt/c/Program Files/Microsoft MPI/Bin/:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/:/mnt/c/Program Files/CMake/bin:/mnt/c/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/160/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/160/DTS/Binn/:/mnt/c/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/:/mnt/c/cliontoolchains/mingw64/bin:/mnt/c/cliontoolchains/gcc-arm-none-eabi-10.3-2021.10/bin:/mnt/c/cliontoolchains/OpenOCD-2023100:/mnt/c/Program Files (x86)/ZeroTier/One/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Inkscape/bin:/mnt/d/Trae/bin:/mnt/c/Users/30586/AppData/Local/Programs/Python/Python312/Scripts/:/mnt/c/Users/30586/AppData/Local/Programs/Python/Python312/:/mnt/c/Program Files/MySQL/MySQL Shell 8.0/bin/:/mnt/c/Users/30586/AppData/Local/Microsoft/WindowsApps:/mnt/d/vscode1/Microsoft VS Code/bin:/mnt/c/Program Files (x86)/serialplot/bin:/mnt/c/Program Files/JetBrains/CLion 2023.2.2/bin:/mnt/c/Windows/System32:/mnt/d/pycharm/PyCharm Community Edition 2024.2.3/bin:/mnt/d/anacnda1/Scripts:/mnt/d/anaconda1:/mnt/c/Users/30586/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/30586/.dotnet/tools:/mnt/d/anaconda1/Library/bin:/mnt/d/Latex/texlive/2024/bin/windows:/mnt/d/Tomcat/tomcat/bin/:/mnt/c/Users/30586/AppData/Roaming/npm:/mnt/d/cursor/resources/app/bin:/mnt/c/Program Files/Inkscape/bin:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-d7bb036b3b.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/lzy/deus_simulation/sentry_ws/build/ros2_livox_simulation'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7890'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', 'VSCODE_WSL_EXT_LOCATION/up:VSCODE_SERVER_TAR/up'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.018078] (ros2_livox_simulation) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.094246] (ros2_livox_simulation) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.098272] (-) TimerEvent: {}
+[0.198459] (-) TimerEvent: {}
+[0.298727] (-) TimerEvent: {}
+[0.323209] (ros2_livox_simulation) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.325912] (ros2_livox_simulation) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.332117] (ros2_livox_simulation) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.340288] (ros2_livox_simulation) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.350619] (ros2_livox_simulation) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.379935] (ros2_livox_simulation) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.381707] (ros2_livox_simulation) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.398829] (-) TimerEvent: {}
+[0.499092] (-) TimerEvent: {}
+[0.599431] (-) TimerEvent: {}
+[0.699962] (-) TimerEvent: {}
+[0.800217] (-) TimerEvent: {}
+[0.900774] (-) TimerEvent: {}
+[1.001172] (-) TimerEvent: {}
+[1.101421] (-) TimerEvent: {}
+[1.201654] (-) TimerEvent: {}
+[1.301927] (-) TimerEvent: {}
+[1.402209] (-) TimerEvent: {}
+[1.502499] (-) TimerEvent: {}
+[1.602760] (-) TimerEvent: {}
+[1.703047] (-) TimerEvent: {}
+[1.803278] (-) TimerEvent: {}
+[1.903498] (-) TimerEvent: {}
+[2.003790] (-) TimerEvent: {}
+[2.104037] (-) TimerEvent: {}
+[2.204402] (-) TimerEvent: {}
+[2.304885] (-) TimerEvent: {}
+[2.405324] (-) TimerEvent: {}
+[2.505968] (-) TimerEvent: {}
+[2.606407] (-) TimerEvent: {}
+[2.706671] (-) TimerEvent: {}
+[2.807017] (-) TimerEvent: {}
+[2.907279] (-) TimerEvent: {}
+[3.007584] (-) TimerEvent: {}
+[3.107824] (-) TimerEvent: {}
+[3.208072] (-) TimerEvent: {}
+[3.308362] (-) TimerEvent: {}
+[3.408584] (-) TimerEvent: {}
+[3.508867] (-) TimerEvent: {}
+[3.609179] (-) TimerEvent: {}
+[3.709425] (-) TimerEvent: {}
+[3.809675] (-) TimerEvent: {}
+[3.909915] (-) TimerEvent: {}
+[4.010204] (-) TimerEvent: {}
+[4.110503] (-) TimerEvent: {}
+[4.210740] (-) TimerEvent: {}
+[4.311008] (-) TimerEvent: {}
+[4.411256] (-) TimerEvent: {}
+[4.511536] (-) TimerEvent: {}
+[4.611830] (-) TimerEvent: {}
+[4.712072] (-) TimerEvent: {}
+[4.812307] (-) TimerEvent: {}
+[4.912532] (-) TimerEvent: {}
+[5.012826] (-) TimerEvent: {}
+[5.113065] (-) TimerEvent: {}
+[5.213305] (-) TimerEvent: {}
+[5.313599] (-) TimerEvent: {}
+[5.413873] (-) TimerEvent: {}
+[5.514131] (-) TimerEvent: {}
+[5.614414] (-) TimerEvent: {}
+[5.714652] (-) TimerEvent: {}
+[5.814904] (-) TimerEvent: {}
+[5.915147] (-) TimerEvent: {}
+[6.015425] (-) TimerEvent: {}
+[6.115642] (-) TimerEvent: {}
+[6.215867] (-) TimerEvent: {}
+[6.316119] (-) TimerEvent: {}
+[6.416365] (-) TimerEvent: {}
+[6.516641] (-) TimerEvent: {}
+[6.616902] (-) TimerEvent: {}
+[6.717201] (-) TimerEvent: {}
+[6.817440] (-) TimerEvent: {}
+[6.917643] (-) TimerEvent: {}
+[7.017896] (-) TimerEvent: {}
+[7.118116] (-) TimerEvent: {}
+[7.218343] (-) TimerEvent: {}
+[7.318615] (-) TimerEvent: {}
+[7.418920] (-) TimerEvent: {}
+[7.519173] (-) TimerEvent: {}
+[7.619444] (-) TimerEvent: {}
+[7.719724] (-) TimerEvent: {}
+[7.819998] (-) TimerEvent: {}
+[7.920257] (-) TimerEvent: {}
+[8.020490] (-) TimerEvent: {}
+[8.120794] (-) TimerEvent: {}
+[8.221045] (-) TimerEvent: {}
+[8.321323] (-) TimerEvent: {}
+[8.421591] (-) TimerEvent: {}
+[8.521877] (-) TimerEvent: {}
+[8.622106] (-) TimerEvent: {}
+[8.722389] (-) TimerEvent: {}
+[8.822664] (-) TimerEvent: {}
+[8.922911] (-) TimerEvent: {}
+[9.013874] (ros2_livox_simulation) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[9.022963] (-) TimerEvent: {}
+[9.067677] (ros2_livox_simulation) StdoutLine: {'line': b'-- Found gazebo_dev: 3.9.0 (/opt/ros/humble/share/gazebo_dev/cmake)\n'}
+[9.105360] (ros2_livox_simulation) StdoutLine: {'line': b'-- Found DART: /usr/include (Required is at least version "6.6") found components: dart \n'}
+[9.123078] (-) TimerEvent: {}
+[9.123280] (ros2_livox_simulation) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.40.0") found components: thread system filesystem program_options regex iostreams date_time \n'}
+[9.129300] (ros2_livox_simulation) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") \n'}
+[9.131807] (ros2_livox_simulation) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[9.138116] (ros2_livox_simulation) StdoutLine: {'line': b'-- Searching for dependencies of ignition-math6\n'}
+[9.139963] (ros2_livox_simulation) StdoutLine: {'line': b'-- Looking for OGRE...\n'}
+[9.144946] (ros2_livox_simulation) StdoutLine: {'line': b'-- Found Ogre Ghadamon (1.9.0)\n'}
+[9.145259] (ros2_livox_simulation) StdoutLine: {'line': b'-- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so\n'}
+[9.151520] (ros2_livox_simulation) StdoutLine: {'line': b'-- Looking for OGRE_Paging...\n'}
+[9.151774] (ros2_livox_simulation) StdoutLine: {'line': b'-- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so\n'}
+[9.151972] (ros2_livox_simulation) StdoutLine: {'line': b'-- Looking for OGRE_Terrain...\n'}
+[9.152012] (ros2_livox_simulation) StdoutLine: {'line': b'-- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so\n'}
+[9.152039] (ros2_livox_simulation) StdoutLine: {'line': b'-- Looking for OGRE_Property...\n'}
+[9.152064] (ros2_livox_simulation) StdoutLine: {'line': b'-- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so\n'}
+[9.152089] (ros2_livox_simulation) StdoutLine: {'line': b'-- Looking for OGRE_RTShaderSystem...\n'}
+[9.152112] (ros2_livox_simulation) StdoutLine: {'line': b'-- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so\n'}
+[9.152137] (ros2_livox_simulation) StdoutLine: {'line': b'-- Looking for OGRE_Volume...\n'}
+[9.152160] (ros2_livox_simulation) StdoutLine: {'line': b'-- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so\n'}
+[9.152186] (ros2_livox_simulation) StdoutLine: {'line': b'-- Looking for OGRE_Overlay...\n'}
+[9.152210] (ros2_livox_simulation) StdoutLine: {'line': b'-- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so\n'}
+[9.223168] (-) TimerEvent: {}
+[9.323433] (-) TimerEvent: {}
+[9.423732] (-) TimerEvent: {}
+[9.524012] (-) TimerEvent: {}
+[9.624249] (-) TimerEvent: {}
+[9.724530] (-) TimerEvent: {}
+[9.824863] (-) TimerEvent: {}
+[9.925088] (-) TimerEvent: {}
+[10.025363] (-) TimerEvent: {}
+[10.125582] (-) TimerEvent: {}
+[10.225829] (-) TimerEvent: {}
+[10.326103] (-) TimerEvent: {}
+[10.426381] (-) TimerEvent: {}
+[10.526713] (-) TimerEvent: {}
+[10.626985] (-) TimerEvent: {}
+[10.727242] (-) TimerEvent: {}
+[10.827549] (-) TimerEvent: {}
+[10.927818] (-) TimerEvent: {}
+[11.028179] (-) TimerEvent: {}
+[11.128523] (-) TimerEvent: {}
+[11.228818] (-) TimerEvent: {}
+[11.329184] (-) TimerEvent: {}
+[11.429424] (-) TimerEvent: {}
+[11.529711] (-) TimerEvent: {}
+[11.629957] (-) TimerEvent: {}
+[11.730209] (-) TimerEvent: {}
+[11.830510] (-) TimerEvent: {}
+[11.930796] (-) TimerEvent: {}
+[12.031097] (-) TimerEvent: {}
+[12.131377] (-) TimerEvent: {}
+[12.231812] (-) TimerEvent: {}
+[12.332122] (-) TimerEvent: {}
+[12.432390] (-) TimerEvent: {}
+[12.532683] (-) TimerEvent: {}
+[12.632901] (-) TimerEvent: {}
+[12.733213] (-) TimerEvent: {}
+[12.833498] (-) TimerEvent: {}
+[12.933725] (-) TimerEvent: {}
+[13.033996] (-) TimerEvent: {}
+[13.134227] (-) TimerEvent: {}
+[13.234503] (-) TimerEvent: {}
+[13.334761] (-) TimerEvent: {}
+[13.435027] (-) TimerEvent: {}
+[13.535296] (-) TimerEvent: {}
+[13.635592] (-) TimerEvent: {}
+[13.735968] (-) TimerEvent: {}
+[13.836261] (-) TimerEvent: {}
+[13.936598] (-) TimerEvent: {}
+[14.037158] (-) TimerEvent: {}
+[14.137437] (-) TimerEvent: {}
+[14.237758] (-) TimerEvent: {}
+[14.338072] (-) TimerEvent: {}
+[14.438461] (-) TimerEvent: {}
+[14.538985] (-) TimerEvent: {}
+[14.639371] (-) TimerEvent: {}
+[14.739901] (-) TimerEvent: {}
+[14.840137] (-) TimerEvent: {}
+[14.940367] (-) TimerEvent: {}
+[15.040652] (-) TimerEvent: {}
+[15.140981] (-) TimerEvent: {}
+[15.241289] (-) TimerEvent: {}
+[15.341577] (-) TimerEvent: {}
+[15.441847] (-) TimerEvent: {}
+[15.542170] (-) TimerEvent: {}
+[15.642398] (-) TimerEvent: {}
+[15.742684] (-) TimerEvent: {}
+[15.842945] (-) TimerEvent: {}
+[15.943178] (-) TimerEvent: {}
+[16.043492] (-) TimerEvent: {}
+[16.143780] (-) TimerEvent: {}
+[16.244059] (-) TimerEvent: {}
+[16.344347] (-) TimerEvent: {}
+[16.444590] (-) TimerEvent: {}
+[16.544919] (-) TimerEvent: {}
+[16.645140] (-) TimerEvent: {}
+[16.745421] (-) TimerEvent: {}
+[16.845651] (-) TimerEvent: {}
+[16.946008] (-) TimerEvent: {}
+[17.046284] (-) TimerEvent: {}
+[17.146651] (-) TimerEvent: {}
+[17.246935] (-) TimerEvent: {}
+[17.347250] (-) TimerEvent: {}
+[17.447502] (-) TimerEvent: {}
+[17.547806] (-) TimerEvent: {}
+[17.648039] (-) TimerEvent: {}
+[17.748322] (-) TimerEvent: {}
+[17.848558] (-) TimerEvent: {}
+[17.948838] (-) TimerEvent: {}
+[18.049108] (-) TimerEvent: {}
+[18.149382] (-) TimerEvent: {}
+[18.249644] (-) TimerEvent: {}
+[18.349901] (-) TimerEvent: {}
+[18.450129] (-) TimerEvent: {}
+[18.550406] (-) TimerEvent: {}
+[18.650633] (-) TimerEvent: {}
+[18.750904] (-) TimerEvent: {}
+[18.851141] (-) TimerEvent: {}
+[18.951422] (-) TimerEvent: {}
+[19.051698] (-) TimerEvent: {}
+[19.151986] (-) TimerEvent: {}
+[19.252266] (-) TimerEvent: {}
+[19.352555] (-) TimerEvent: {}
+[19.452808] (-) TimerEvent: {}
+[19.553101] (-) TimerEvent: {}
+[19.653349] (-) TimerEvent: {}
+[19.753627] (-) TimerEvent: {}
+[19.853860] (-) TimerEvent: {}
+[19.954077] (-) TimerEvent: {}
+[20.054375] (-) TimerEvent: {}
+[20.154624] (-) TimerEvent: {}
+[20.254945] (-) TimerEvent: {}
+[20.355212] (-) TimerEvent: {}
+[20.455462] (-) TimerEvent: {}
+[20.555738] (-) TimerEvent: {}
+[20.655990] (-) TimerEvent: {}
+[20.756259] (-) TimerEvent: {}
+[20.856537] (-) TimerEvent: {}
+[20.956844] (-) TimerEvent: {}
+[21.057107] (-) TimerEvent: {}
+[21.157467] (-) TimerEvent: {}
+[21.257885] (-) TimerEvent: {}
+[21.358341] (-) TimerEvent: {}
+[21.458609] (-) TimerEvent: {}
+[21.558916] (-) TimerEvent: {}
+[21.659140] (-) TimerEvent: {}
+[21.759442] (-) TimerEvent: {}
+[21.859710] (-) TimerEvent: {}
+[21.960069] (-) TimerEvent: {}
+[22.060356] (-) TimerEvent: {}
+[22.160620] (-) TimerEvent: {}
+[22.260943] (-) TimerEvent: {}
+[22.361376] (-) TimerEvent: {}
+[22.462020] (-) TimerEvent: {}
+[22.562281] (-) TimerEvent: {}
+[22.662603] (-) TimerEvent: {}
+[22.762917] (-) TimerEvent: {}
+[22.863237] (-) TimerEvent: {}
+[22.963665] (-) TimerEvent: {}
+[23.064012] (-) TimerEvent: {}
+[23.164288] (-) TimerEvent: {}
+[23.264559] (-) TimerEvent: {}
+[23.364857] (-) TimerEvent: {}
+[23.465150] (-) TimerEvent: {}
+[23.565398] (-) TimerEvent: {}
+[23.665710] (-) TimerEvent: {}
+[23.766010] (-) TimerEvent: {}
+[23.866275] (-) TimerEvent: {}
+[23.966592] (-) TimerEvent: {}
+[24.066836] (-) TimerEvent: {}
+[24.167137] (-) TimerEvent: {}
+[24.267414] (-) TimerEvent: {}
+[24.367717] (-) TimerEvent: {}
+[24.467980] (-) TimerEvent: {}
+[24.568276] (-) TimerEvent: {}
+[24.668613] (-) TimerEvent: {}
+[24.768950] (-) TimerEvent: {}
+[24.869260] (-) TimerEvent: {}
+[24.969522] (-) TimerEvent: {}
+[25.069813] (-) TimerEvent: {}
+[25.170087] (-) TimerEvent: {}
+[25.270369] (-) TimerEvent: {}
+[25.370685] (-) TimerEvent: {}
+[25.470984] (-) TimerEvent: {}
+[25.571276] (-) TimerEvent: {}
+[25.671608] (-) TimerEvent: {}
+[25.771889] (-) TimerEvent: {}
+[25.872208] (-) TimerEvent: {}
+[25.972534] (-) TimerEvent: {}
+[26.073001] (-) TimerEvent: {}
+[26.173273] (-) TimerEvent: {}
+[26.273548] (-) TimerEvent: {}
+[26.373818] (-) TimerEvent: {}
+[26.474137] (-) TimerEvent: {}
+[26.574441] (-) TimerEvent: {}
+[26.674731] (-) TimerEvent: {}
+[26.774984] (-) TimerEvent: {}
+[26.875280] (-) TimerEvent: {}
+[26.975597] (-) TimerEvent: {}
+[27.075904] (-) TimerEvent: {}
+[27.176202] (-) TimerEvent: {}
+[27.276549] (-) TimerEvent: {}
+[27.376877] (-) TimerEvent: {}
+[27.477167] (-) TimerEvent: {}
+[27.577463] (-) TimerEvent: {}
+[27.677728] (-) TimerEvent: {}
+[27.778027] (-) TimerEvent: {}
+[27.878346] (-) TimerEvent: {}
+[27.978630] (-) TimerEvent: {}
+[28.078950] (-) TimerEvent: {}
+[28.179334] (-) TimerEvent: {}
+[28.279600] (-) TimerEvent: {}
+[28.379841] (-) TimerEvent: {}
+[28.480143] (-) TimerEvent: {}
+[28.580461] (-) TimerEvent: {}
+[28.680848] (-) TimerEvent: {}
+[28.781176] (-) TimerEvent: {}
+[28.881609] (-) TimerEvent: {}
+[28.982078] (-) TimerEvent: {}
+[29.082394] (-) TimerEvent: {}
+[29.182734] (-) TimerEvent: {}
+[29.283236] (-) TimerEvent: {}
+[29.383684] (-) TimerEvent: {}
+[29.483979] (-) TimerEvent: {}
+[29.584316] (-) TimerEvent: {}
+[29.684698] (-) TimerEvent: {}
+[29.784985] (-) TimerEvent: {}
+[29.885288] (-) TimerEvent: {}
+[29.985562] (-) TimerEvent: {}
+[30.085958] (-) TimerEvent: {}
+[30.186327] (-) TimerEvent: {}
+[30.286677] (-) TimerEvent: {}
+[30.386985] (-) TimerEvent: {}
+[30.487298] (-) TimerEvent: {}
+[30.587560] (-) TimerEvent: {}
+[30.687866] (-) TimerEvent: {}
+[30.788162] (-) TimerEvent: {}
+[30.888475] (-) TimerEvent: {}
+[30.988775] (-) TimerEvent: {}
+[31.089050] (-) TimerEvent: {}
+[31.189291] (-) TimerEvent: {}
+[31.289599] (-) TimerEvent: {}
+[31.389893] (-) TimerEvent: {}
+[31.490150] (-) TimerEvent: {}
+[31.590389] (-) TimerEvent: {}
+[31.690649] (-) TimerEvent: {}
+[31.790910] (-) TimerEvent: {}
+[31.891144] (-) TimerEvent: {}
+[31.991384] (-) TimerEvent: {}
+[32.091611] (-) TimerEvent: {}
+[32.191864] (-) TimerEvent: {}
+[32.292121] (-) TimerEvent: {}
+[32.392426] (-) TimerEvent: {}
+[32.492682] (-) TimerEvent: {}
+[32.592908] (-) TimerEvent: {}
+[32.693137] (-) TimerEvent: {}
+[32.793420] (-) TimerEvent: {}
+[32.893648] (-) TimerEvent: {}
+[32.993967] (-) TimerEvent: {}
+[33.094310] (-) TimerEvent: {}
+[33.194667] (-) TimerEvent: {}
+[33.295082] (-) TimerEvent: {}
+[33.395416] (-) TimerEvent: {}
+[33.495669] (-) TimerEvent: {}
+[33.595925] (-) TimerEvent: {}
+[33.696157] (-) TimerEvent: {}
+[33.796434] (-) TimerEvent: {}
+[33.896729] (-) TimerEvent: {}
+[33.996970] (-) TimerEvent: {}
+[34.097212] (-) TimerEvent: {}
+[34.197438] (-) TimerEvent: {}
+[34.297696] (-) TimerEvent: {}
+[34.397942] (-) TimerEvent: {}
+[34.498182] (-) TimerEvent: {}
+[34.598464] (-) TimerEvent: {}
+[34.698838] (-) TimerEvent: {}
+[34.799131] (-) TimerEvent: {}
+[34.899390] (-) TimerEvent: {}
+[34.999627] (-) TimerEvent: {}
+[35.099920] (-) TimerEvent: {}
+[35.200150] (-) TimerEvent: {}
+[35.300428] (-) TimerEvent: {}
+[35.400725] (-) TimerEvent: {}
+[35.500960] (-) TimerEvent: {}
+[35.601186] (-) TimerEvent: {}
+[35.701420] (-) TimerEvent: {}
+[35.801692] (-) TimerEvent: {}
+[35.901926] (-) TimerEvent: {}
+[36.002202] (-) TimerEvent: {}
+[36.102550] (-) TimerEvent: {}
+[36.202908] (-) TimerEvent: {}
+[36.303174] (-) TimerEvent: {}
+[36.403449] (-) TimerEvent: {}
+[36.503723] (-) TimerEvent: {}
+[36.603977] (-) TimerEvent: {}
+[36.704210] (-) TimerEvent: {}
+[36.804486] (-) TimerEvent: {}
+[36.904763] (-) TimerEvent: {}
+[37.005107] (-) TimerEvent: {}
+[37.105472] (-) TimerEvent: {}
+[37.205753] (-) TimerEvent: {}
+[37.306033] (-) TimerEvent: {}
+[37.406362] (-) TimerEvent: {}
+[37.506653] (-) TimerEvent: {}
+[37.606908] (-) TimerEvent: {}
+[37.707139] (-) TimerEvent: {}
+[37.807409] (-) TimerEvent: {}
+[37.907673] (-) TimerEvent: {}
+[38.007903] (-) TimerEvent: {}
+[38.108142] (-) TimerEvent: {}
+[38.208378] (-) TimerEvent: {}
+[38.308669] (-) TimerEvent: {}
+[38.408891] (-) TimerEvent: {}
+[38.509177] (-) TimerEvent: {}
+[38.609417] (-) TimerEvent: {}
+[38.709656] (-) TimerEvent: {}
+[38.809953] (-) TimerEvent: {}
+[38.910200] (-) TimerEvent: {}
+[39.010433] (-) TimerEvent: {}
+[39.110660] (-) TimerEvent: {}
+[39.210901] (-) TimerEvent: {}
+[39.311272] (-) TimerEvent: {}
+[39.411625] (-) TimerEvent: {}
+[39.512029] (-) TimerEvent: {}
+[39.612289] (-) TimerEvent: {}
+[39.712565] (-) TimerEvent: {}
+[39.812831] (-) TimerEvent: {}
+[39.913075] (-) TimerEvent: {}
+[40.013319] (-) TimerEvent: {}
+[40.113579] (-) TimerEvent: {}
+[40.213820] (-) TimerEvent: {}
+[40.314067] (-) TimerEvent: {}
+[40.414320] (-) TimerEvent: {}
+[40.514576] (-) TimerEvent: {}
+[40.614823] (-) TimerEvent: {}
+[40.715063] (-) TimerEvent: {}
+[40.815286] (-) TimerEvent: {}
+[40.915517] (-) TimerEvent: {}
+[41.015864] (-) TimerEvent: {}
+[41.116113] (-) TimerEvent: {}
+[41.216357] (-) TimerEvent: {}
+[41.316662] (-) TimerEvent: {}
+[41.416921] (-) TimerEvent: {}
+[41.517203] (-) TimerEvent: {}
+[41.617461] (-) TimerEvent: {}
+[41.717754] (-) TimerEvent: {}
+[41.818031] (-) TimerEvent: {}
+[41.918275] (-) TimerEvent: {}
+[42.018576] (-) TimerEvent: {}
+[42.118845] (-) TimerEvent: {}
+[42.219121] (-) TimerEvent: {}
+[42.319405] (-) TimerEvent: {}
+[42.419675] (-) TimerEvent: {}
+[42.519946] (-) TimerEvent: {}
+[42.620218] (-) TimerEvent: {}
+[42.720502] (-) TimerEvent: {}
+[42.820754] (-) TimerEvent: {}
+[42.920981] (-) TimerEvent: {}
+[43.021246] (-) TimerEvent: {}
+[43.121508] (-) TimerEvent: {}
+[43.221751] (-) TimerEvent: {}
+[43.322029] (-) TimerEvent: {}
+[43.422279] (-) TimerEvent: {}
+[43.522549] (-) TimerEvent: {}
+[43.622860] (-) TimerEvent: {}
+[43.723167] (-) TimerEvent: {}
+[43.823425] (-) TimerEvent: {}
+[43.923664] (-) TimerEvent: {}
+[44.023939] (-) TimerEvent: {}
+[44.124220] (-) TimerEvent: {}
+[44.224509] (-) TimerEvent: {}
+[44.324781] (-) TimerEvent: {}
+[44.425043] (-) TimerEvent: {}
+[44.525322] (-) TimerEvent: {}
+[44.625631] (-) TimerEvent: {}
+[44.725979] (-) TimerEvent: {}
+[44.826264] (-) TimerEvent: {}
+[44.926516] (-) TimerEvent: {}
+[45.026766] (-) TimerEvent: {}
+[45.127008] (-) TimerEvent: {}
+[45.227306] (-) TimerEvent: {}
+[45.327575] (-) TimerEvent: {}
+[45.427855] (-) TimerEvent: {}
+[45.528131] (-) TimerEvent: {}
+[45.628444] (-) TimerEvent: {}
+[45.728753] (-) TimerEvent: {}
+[45.828978] (-) TimerEvent: {}
+[45.909304] (ros2_livox_simulation) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[45.909581] (ros2_livox_simulation) StdoutLine: {'line': b'-- Looking for ignition-transport8 -- found version 8.2.1\n'}
+[45.909929] (ros2_livox_simulation) StdoutLine: {'line': b'-- Searching for dependencies of ignition-transport8\n'}
+[45.929033] (-) TimerEvent: {}
+[46.029293] (-) TimerEvent: {}
+[46.129622] (-) TimerEvent: {}
+[46.229887] (-) TimerEvent: {}
+[46.330163] (-) TimerEvent: {}
+[46.430412] (-) TimerEvent: {}
+[46.530727] (-) TimerEvent: {}
+[46.630997] (-) TimerEvent: {}
+[46.731261] (-) TimerEvent: {}
+[46.831521] (-) TimerEvent: {}
+[46.931796] (-) TimerEvent: {}
+[47.032031] (-) TimerEvent: {}
+[47.132255] (-) TimerEvent: {}
+[47.232482] (-) TimerEvent: {}
+[47.332856] (-) TimerEvent: {}
+[47.433111] (-) TimerEvent: {}
+[47.533362] (-) TimerEvent: {}
+[47.633747] (-) TimerEvent: {}
+[47.734060] (-) TimerEvent: {}
+[47.834308] (-) TimerEvent: {}
+[47.934546] (-) TimerEvent: {}
+[48.034821] (-) TimerEvent: {}
+[48.135109] (-) TimerEvent: {}
+[48.235373] (-) TimerEvent: {}
+[48.254365] (ros2_livox_simulation) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") \n'}
+[48.308737] (ros2_livox_simulation) StdoutLine: {'line': b"-- Checking for module 'uuid'\n"}
+[48.315183] (ros2_livox_simulation) StdoutLine: {'line': b'--   Found uuid, version 2.37.2\n'}
+[48.331703] (ros2_livox_simulation) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[48.332037] (ros2_livox_simulation) StdoutLine: {'line': b'-- Searching for dependencies of ignition-msgs5\n'}
+[48.335422] (-) TimerEvent: {}
+[48.435623] (-) TimerEvent: {}
+[48.535868] (-) TimerEvent: {}
+[48.636151] (-) TimerEvent: {}
+[48.736439] (-) TimerEvent: {}
+[48.836741] (-) TimerEvent: {}
+[48.937011] (-) TimerEvent: {}
+[49.037296] (-) TimerEvent: {}
+[49.137569] (-) TimerEvent: {}
+[49.237861] (-) TimerEvent: {}
+[49.338128] (-) TimerEvent: {}
+[49.438391] (-) TimerEvent: {}
+[49.538639] (-) TimerEvent: {}
+[49.638940] (-) TimerEvent: {}
+[49.739187] (-) TimerEvent: {}
+[49.839460] (-) TimerEvent: {}
+[49.939742] (-) TimerEvent: {}
+[50.039995] (-) TimerEvent: {}
+[50.140274] (-) TimerEvent: {}
+[50.240564] (-) TimerEvent: {}
+[50.340827] (-) TimerEvent: {}
+[50.441123] (-) TimerEvent: {}
+[50.541382] (-) TimerEvent: {}
+[50.605159] (ros2_livox_simulation) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[50.607864] (ros2_livox_simulation) StdoutLine: {'line': b"-- Checking for module 'tinyxml2'\n"}
+[50.614417] (ros2_livox_simulation) StdoutLine: {'line': b'--   Found tinyxml2, version 9.0.0\n'}
+[50.631062] (ros2_livox_simulation) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[50.631243] (ros2_livox_simulation) StdoutLine: {'line': b'-- Looking for ignition-common3 -- found version 3.14.0\n'}
+[50.631509] (ros2_livox_simulation) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common3\n'}
+[50.631659] (ros2_livox_simulation) StdoutLine: {'line': b'-- Looking for dlfcn.h - found\n'}
+[50.631708] (ros2_livox_simulation) StdoutLine: {'line': b'-- Looking for libdl - found\n'}
+[50.641420] (-) TimerEvent: {}
+[50.741671] (-) TimerEvent: {}
+[50.828406] (ros2_livox_simulation) StdoutLine: {'line': b'-- Searching for <ignition-common3> component [graphics]\n'}
+[50.828549] (ros2_livox_simulation) StdoutLine: {'line': b'-- Looking for ignition-common3-graphics -- found version 3.14.0\n'}
+[50.828780] (ros2_livox_simulation) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common3-graphics\n'}
+[50.828970] (ros2_livox_simulation) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[50.829631] (ros2_livox_simulation) StdoutLine: {'line': b'-- Looking for ignition-fuel_tools4 -- found version 4.4.0\n'}
+[50.829774] (ros2_livox_simulation) StdoutLine: {'line': b'-- Searching for dependencies of ignition-fuel_tools4\n'}
+[50.841731] (-) TimerEvent: {}
+[50.941958] (-) TimerEvent: {}
+[51.042231] (-) TimerEvent: {}
+[51.142502] (-) TimerEvent: {}
+[51.242766] (-) TimerEvent: {}
+[51.343039] (-) TimerEvent: {}
+[51.443281] (-) TimerEvent: {}
+[51.543556] (-) TimerEvent: {}
+[51.643903] (-) TimerEvent: {}
+[51.744290] (-) TimerEvent: {}
+[51.844541] (-) TimerEvent: {}
+[51.944891] (-) TimerEvent: {}
+[52.045137] (-) TimerEvent: {}
+[52.145392] (-) TimerEvent: {}
+[52.245643] (-) TimerEvent: {}
+[52.345927] (-) TimerEvent: {}
+[52.446174] (-) TimerEvent: {}
+[52.546492] (-) TimerEvent: {}
+[52.646812] (-) TimerEvent: {}
+[52.747096] (-) TimerEvent: {}
+[52.847335] (-) TimerEvent: {}
+[52.947614] (-) TimerEvent: {}
+[53.047891] (-) TimerEvent: {}
+[53.148121] (-) TimerEvent: {}
+[53.248449] (-) TimerEvent: {}
+[53.303645] (ros2_livox_simulation) StdoutLine: {'line': b"-- Checking for module 'jsoncpp'\n"}
+[53.310244] (ros2_livox_simulation) StdoutLine: {'line': b'--   Found jsoncpp, version 1.9.5\n'}
+[53.330152] (ros2_livox_simulation) StdoutLine: {'line': b"-- Checking for module 'libzip'\n"}
+[53.336551] (ros2_livox_simulation) StdoutLine: {'line': b'--   Found libzip, version 1.7.3\n'}
+[53.348514] (-) TimerEvent: {}
+[53.353734] (ros2_livox_simulation) StdoutLine: {'line': b'-- Looking for ignition-common3 -- found version 3.14.0\n'}
+[53.353906] (ros2_livox_simulation) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[53.354102] (ros2_livox_simulation) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[53.354993] (ros2_livox_simulation) StdoutLine: {'line': b'-- Gazebo version: 11.10\n'}
+[53.355293] (ros2_livox_simulation) StdoutLine: {'line': b'-- Found gazebo_ros: 3.9.0 (/opt/ros/humble/share/gazebo_ros/cmake)\n'}
+[53.357339] (ros2_livox_simulation) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[53.373670] (ros2_livox_simulation) StdoutLine: {'line': b'-- Found tf2_ros: 0.25.20 (/opt/ros/humble/share/tf2_ros/cmake)\n'}
+[53.417710] (ros2_livox_simulation) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[53.422895] (ros2_livox_simulation) StdoutLine: {'line': b'-- Found livox_ros_driver2: 1.0.0 (/home/lzy/deus_simulation/sentry_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake)\n'}
+[53.447712] (ros2_livox_simulation) StdoutLine: {'line': b'-- Eigen found (include: /usr/include/eigen3, version: 3.4.0)\n'}
+[53.448615] (-) TimerEvent: {}
+[53.548843] (-) TimerEvent: {}
+[53.649108] (-) TimerEvent: {}
+[53.749387] (-) TimerEvent: {}
+[53.849664] (-) TimerEvent: {}
+[53.949940] (-) TimerEvent: {}
+[54.050214] (-) TimerEvent: {}
+[54.150477] (-) TimerEvent: {}
+[54.250773] (-) TimerEvent: {}
+[54.351054] (-) TimerEvent: {}
+[54.451327] (-) TimerEvent: {}
+[54.551615] (-) TimerEvent: {}
+[54.651855] (-) TimerEvent: {}
+[54.752083] (-) TimerEvent: {}
+[54.852369] (-) TimerEvent: {}
+[54.952653] (-) TimerEvent: {}
+[55.052924] (-) TimerEvent: {}
+[55.153176] (-) TimerEvent: {}
+[55.253457] (-) TimerEvent: {}
+[55.353749] (-) TimerEvent: {}
+[55.454049] (-) TimerEvent: {}
+[55.554358] (-) TimerEvent: {}
+[55.654644] (-) TimerEvent: {}
+[55.754931] (-) TimerEvent: {}
+[55.855207] (-) TimerEvent: {}
+[55.955474] (-) TimerEvent: {}
+[56.055748] (-) TimerEvent: {}
+[56.156028] (-) TimerEvent: {}
+[56.233730] (ros2_livox_simulation) StdoutLine: {'line': b'-- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)\n'}
+[56.256169] (-) TimerEvent: {}
+[56.356517] (-) TimerEvent: {}
+[56.456805] (-) TimerEvent: {}
+[56.557097] (-) TimerEvent: {}
+[56.657334] (-) TimerEvent: {}
+[56.757646] (-) TimerEvent: {}
+[56.857912] (-) TimerEvent: {}
+[56.958305] (-) TimerEvent: {}
+[57.058567] (-) TimerEvent: {}
+[57.158842] (-) TimerEvent: {}
+[57.259087] (-) TimerEvent: {}
+[57.359373] (-) TimerEvent: {}
+[57.459626] (-) TimerEvent: {}
+[57.559872] (-) TimerEvent: {}
+[57.660104] (-) TimerEvent: {}
+[57.760384] (-) TimerEvent: {}
+[57.860671] (-) TimerEvent: {}
+[57.960929] (-) TimerEvent: {}
+[58.061178] (-) TimerEvent: {}
+[58.161415] (-) TimerEvent: {}
+[58.261674] (-) TimerEvent: {}
+[58.361978] (-) TimerEvent: {}
+[58.462244] (-) TimerEvent: {}
+[58.562515] (-) TimerEvent: {}
+[58.662776] (-) TimerEvent: {}
+[58.763032] (-) TimerEvent: {}
+[58.863303] (-) TimerEvent: {}
+[58.963571] (-) TimerEvent: {}
+[59.063832] (-) TimerEvent: {}
+[59.164099] (-) TimerEvent: {}
+[59.264422] (-) TimerEvent: {}
+[59.364698] (-) TimerEvent: {}
+[59.464996] (-) TimerEvent: {}
+[59.565264] (-) TimerEvent: {}
+[59.665543] (-) TimerEvent: {}
+[59.765908] (-) TimerEvent: {}
+[59.866155] (-) TimerEvent: {}
+[59.966396] (-) TimerEvent: {}
+[60.066694] (-) TimerEvent: {}
+[60.166966] (-) TimerEvent: {}
+[60.267238] (-) TimerEvent: {}
+[60.367533] (-) TimerEvent: {}
+[60.467997] (-) TimerEvent: {}
+[60.568553] (-) TimerEvent: {}
+[60.668993] (-) TimerEvent: {}
+[60.769391] (-) TimerEvent: {}
+[60.869833] (-) TimerEvent: {}
+[60.970196] (-) TimerEvent: {}
+[61.070506] (-) TimerEvent: {}
+[61.170818] (-) TimerEvent: {}
+[61.271199] (-) TimerEvent: {}
+[61.371515] (-) TimerEvent: {}
+[61.471819] (-) TimerEvent: {}
+[61.572121] (-) TimerEvent: {}
+[61.672439] (-) TimerEvent: {}
+[61.772773] (-) TimerEvent: {}
+[61.873086] (-) TimerEvent: {}
+[61.973456] (-) TimerEvent: {}
+[62.073886] (-) TimerEvent: {}
+[62.174197] (-) TimerEvent: {}
+[62.274512] (-) TimerEvent: {}
+[62.374866] (-) TimerEvent: {}
+[62.475176] (-) TimerEvent: {}
+[62.575906] (-) TimerEvent: {}
+[62.676653] (-) TimerEvent: {}
+[62.777523] (-) TimerEvent: {}
+[62.878339] (-) TimerEvent: {}
+[62.978672] (-) TimerEvent: {}
+[63.079720] (-) TimerEvent: {}
+[63.180068] (-) TimerEvent: {}
+[63.281752] (-) TimerEvent: {}
+[63.383560] (-) TimerEvent: {}
+[63.430454] (ros2_livox_simulation) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[63.434378] (ros2_livox_simulation) StdoutLine: {'line': b'-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)\n'}
+[63.484377] (-) TimerEvent: {}
+[63.585388] (-) TimerEvent: {}
+[63.686166] (-) TimerEvent: {}
+[63.787563] (-) TimerEvent: {}
+[63.888322] (-) TimerEvent: {}
+[63.989170] (-) TimerEvent: {}
+[64.090197] (-) TimerEvent: {}
+[64.190945] (-) TimerEvent: {}
+[64.291933] (-) TimerEvent: {}
+[64.393003] (-) TimerEvent: {}
+[64.493787] (-) TimerEvent: {}
+[64.594530] (-) TimerEvent: {}
+[64.694966] (-) TimerEvent: {}
+[64.795378] (-) TimerEvent: {}
+[64.896188] (-) TimerEvent: {}
+[64.997909] (-) TimerEvent: {}
+[65.098997] (-) TimerEvent: {}
+[65.200659] (-) TimerEvent: {}
+[65.302320] (-) TimerEvent: {}
+[65.403993] (-) TimerEvent: {}
+[65.504474] (-) TimerEvent: {}
+[65.605031] (-) TimerEvent: {}
+[65.705364] (-) TimerEvent: {}
+[65.805758] (-) TimerEvent: {}
+[65.906378] (-) TimerEvent: {}
+[66.007031] (-) TimerEvent: {}
+[66.108738] (-) TimerEvent: {}
+[66.209566] (-) TimerEvent: {}
+[66.310582] (-) TimerEvent: {}
+[66.411854] (-) TimerEvent: {}
+[66.513568] (-) TimerEvent: {}
+[66.615273] (-) TimerEvent: {}
+[66.716967] (-) TimerEvent: {}
+[66.818671] (-) TimerEvent: {}
+[66.920357] (-) TimerEvent: {}
+[67.022046] (-) TimerEvent: {}
+[67.123922] (-) TimerEvent: {}
+[67.225969] (-) TimerEvent: {}
+[67.326269] (-) TimerEvent: {}
+[67.427155] (-) TimerEvent: {}
+[67.528488] (-) TimerEvent: {}
+[67.629568] (-) TimerEvent: {}
+[67.730661] (-) TimerEvent: {}
+[67.831547] (-) TimerEvent: {}
+[67.918078] (ros2_livox_simulation) StdoutLine: {'line': b'-- Eigen found (include: /usr/include/eigen3, version: 3.4.0)\n'}
+[67.922146] (ros2_livox_simulation) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[67.925988] (ros2_livox_simulation) StdoutLine: {'line': b'-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)\n'}
+[67.931710] (-) TimerEvent: {}
+[68.032033] (-) TimerEvent: {}
+[68.132815] (-) TimerEvent: {}
+[68.233838] (-) TimerEvent: {}
+[68.334830] (-) TimerEvent: {}
+[68.436182] (-) TimerEvent: {}
+[68.537528] (-) TimerEvent: {}
+[68.638898] (-) TimerEvent: {}
+[68.739941] (-) TimerEvent: {}
+[68.840987] (-) TimerEvent: {}
+[68.941371] (-) TimerEvent: {}
+[69.041789] (-) TimerEvent: {}
+[69.142116] (-) TimerEvent: {}
+[69.242496] (-) TimerEvent: {}
+[69.343117] (-) TimerEvent: {}
+[69.443546] (-) TimerEvent: {}
+[69.543964] (-) TimerEvent: {}
+[69.644314] (-) TimerEvent: {}
+[69.744757] (-) TimerEvent: {}
+[69.846053] (-) TimerEvent: {}
+[69.947407] (-) TimerEvent: {}
+[70.047802] (-) TimerEvent: {}
+[70.148142] (-) TimerEvent: {}
+[70.248506] (-) TimerEvent: {}
+[70.348828] (-) TimerEvent: {}
+[70.449218] (-) TimerEvent: {}
+[70.549716] (-) TimerEvent: {}
+[70.650097] (-) TimerEvent: {}
+[70.750871] (-) TimerEvent: {}
+[70.851453] (-) TimerEvent: {}
+[70.952360] (-) TimerEvent: {}
+[71.052964] (-) TimerEvent: {}
+[71.153473] (-) TimerEvent: {}
+[71.254168] (-) TimerEvent: {}
+[71.354597] (-) TimerEvent: {}
+[71.459065] (-) TimerEvent: {}
+[71.563432] (-) TimerEvent: {}
+[71.667922] (-) TimerEvent: {}
+[71.750792] (ros2_livox_simulation) StdoutLine: {'line': b'-- Found Qhull version 8.0.2\n'}
+[71.769514] (-) TimerEvent: {}
+[71.873755] (-) TimerEvent: {}
+[71.975839] (-) TimerEvent: {}
+[72.080291] (-) TimerEvent: {}
+[72.186986] (-) TimerEvent: {}
+[72.291378] (-) TimerEvent: {}
+[72.393613] (-) TimerEvent: {}
+[72.500047] (-) TimerEvent: {}
+[72.604518] (-) TimerEvent: {}
+[72.709049] (-) TimerEvent: {}
+[72.813328] (-) TimerEvent: {}
+[72.917613] (-) TimerEvent: {}
+[73.022081] (-) TimerEvent: {}
+[73.126419] (-) TimerEvent: {}
+[73.227311] (-) TimerEvent: {}
+[73.331760] (-) TimerEvent: {}
+[73.440429] (-) TimerEvent: {}
+[73.548411] (-) TimerEvent: {}
+[73.657095] (-) TimerEvent: {}
+[73.765777] (-) TimerEvent: {}
+[73.874457] (-) TimerEvent: {}
+[73.983139] (-) TimerEvent: {}
+[74.091818] (-) TimerEvent: {}
+[74.200491] (-) TimerEvent: {}
+[74.309161] (-) TimerEvent: {}
+[74.418124] (-) TimerEvent: {}
+[74.526840] (-) TimerEvent: {}
+[74.635438] (-) TimerEvent: {}
+[74.744150] (-) TimerEvent: {}
+[74.852823] (-) TimerEvent: {}
+[74.961500] (-) TimerEvent: {}
+[75.070195] (-) TimerEvent: {}
+[75.178943] (-) TimerEvent: {}
+[75.287703] (-) TimerEvent: {}
+[75.396385] (-) TimerEvent: {}
+[75.505041] (-) TimerEvent: {}
+[75.591278] (ros2_livox_simulation) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[75.605527] (-) TimerEvent: {}
+[75.705875] (-) TimerEvent: {}
+[75.806615] (-) TimerEvent: {}
+[75.907072] (-) TimerEvent: {}
+[76.007922] (-) TimerEvent: {}
+[76.108591] (-) TimerEvent: {}
+[76.209381] (-) TimerEvent: {}
+[76.311408] (-) TimerEvent: {}
+[76.413938] (-) TimerEvent: {}
+[76.522645] (-) TimerEvent: {}
+[76.631330] (-) TimerEvent: {}
+[76.738586] (-) TimerEvent: {}
+[76.847237] (-) TimerEvent: {}
+[76.955879] (-) TimerEvent: {}
+[77.064571] (-) TimerEvent: {}
+[77.173349] (-) TimerEvent: {}
+[77.282007] (-) TimerEvent: {}
+[77.382801] (-) TimerEvent: {}
+[77.483207] (-) TimerEvent: {}
+[77.583508] (-) TimerEvent: {}
+[77.683768] (-) TimerEvent: {}
+[77.784039] (-) TimerEvent: {}
+[77.884306] (-) TimerEvent: {}
+[77.984596] (-) TimerEvent: {}
+[78.084890] (-) TimerEvent: {}
+[78.185216] (-) TimerEvent: {}
+[78.285567] (-) TimerEvent: {}
+[78.385952] (-) TimerEvent: {}
+[78.486241] (-) TimerEvent: {}
+[78.586545] (-) TimerEvent: {}
+[78.686819] (-) TimerEvent: {}
+[78.787114] (-) TimerEvent: {}
+[78.887391] (-) TimerEvent: {}
+[78.987744] (-) TimerEvent: {}
+[79.088043] (-) TimerEvent: {}
+[79.188367] (-) TimerEvent: {}
+[79.282874] (ros2_livox_simulation) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: chrono \n'}
+[79.286145] (ros2_livox_simulation) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[79.288375] (-) TimerEvent: {}
+[79.388613] (-) TimerEvent: {}
+[79.452054] (ros2_livox_simulation) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[79.453177] (ros2_livox_simulation) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[79.453594] (ros2_livox_simulation) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/lzy/deus_simulation/sentry_ws/src/livox_laser_simulation_ros2-main/include\n'}
+[79.453688] (ros2_livox_simulation) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[79.454275] (ros2_livox_simulation) StdoutLine: {'line': b"-- Added test 'cpplint' to check C / C++ code against the Google style\n"}
+[79.454354] (ros2_livox_simulation) StdoutLine: {'line': b'-- Configured cpplint exclude dirs and/or files: \n'}
+[79.454740] (ros2_livox_simulation) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[79.455514] (ros2_livox_simulation) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[79.455573] (ros2_livox_simulation) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[79.455658] (ros2_livox_simulation) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[79.456417] (ros2_livox_simulation) StdoutLine: {'line': b'-- Configuring done\n'}
+[79.484827] (ros2_livox_simulation) StdoutLine: {'line': b'-- Generating done\n'}
+[79.488666] (-) TimerEvent: {}
+[79.489684] (ros2_livox_simulation) StdoutLine: {'line': b'-- Build files have been written to: /home/lzy/deus_simulation/sentry_ws/build/ros2_livox_simulation\n'}
+[79.503223] (ros2_livox_simulation) CommandEnded: {'returncode': 0}
+[79.503872] (ros2_livox_simulation) JobProgress: {'identifier': 'ros2_livox_simulation', 'progress': 'build'}
+[79.504162] (ros2_livox_simulation) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/lzy/deus_simulation/sentry_ws/build/ros2_livox_simulation', '--', '-j20', '-l20'], 'cwd': '/home/lzy/deus_simulation/sentry_ws/build/ros2_livox_simulation', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7890'), ('no_proxy', '127.0.0.1,192.168.*,172.31.*,172.30.*,172.29.*,172.28.*,172.27.*,172.26.*,172.25.*,172.24.*,172.23.*,172.22.*,172.21.*,172.20.*,172.19.*,172.18.*,172.17.*,172.16.*,10.*,127.*,localhost,<local>'), ('USER', 'lzy'), ('GIT_ASKPASS', '/home/lzy/.vscode-server/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/lzy'), ('OLDPWD', '/home/lzy/deus_simulation/sentry_ws/src/livox_ros_driver2'), ('TERM_PROGRAM_VERSION', '1.114.0'), ('NO_PROXY', '127.0.0.1,192.168.*,172.31.*,172.30.*,172.29.*,172.28.*,172.27.*,172.26.*,172.25.*,172.24.*,172.23.*,172.22.*,172.21.*,172.20.*,172.19.*,172.18.*,172.17.*,172.16.*,10.*,127.*,localhost,<local>'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-1e0691d0-30c9-4ee3-ba88-152eae2cea82.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/lzy/.vscode-server/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/lzy/.vscode-server/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('WSL_DISTRO_NAME', 'Ubuntu_2204'), ('WAYLAND_DISPLAY', 'wayland-0'), ('https_proxy', 'http://127.0.0.1:7890'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'lzy'), ('NAME', 'hjhsnaozi'), ('WSL_INTEROP', '/run/WSL/702_interop'), ('http_proxy', 'http://127.0.0.1:7890'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/lzy/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/lzy/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/lzy/.vscode-server/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/bin/remote-cli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/d/vscode1/Microsoft VS Code:/mnt/d/cursor/resources/app/bin:/mnt/d/VMware/bin/:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.4/bin:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.4/libnvvp:/mnt/c/Program Files/Common Files/Oracle/Java/javapath:/mnt/c/Program Files/Microsoft MPI/Bin/:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/:/mnt/c/Program Files/CMake/bin:/mnt/c/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/160/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/160/DTS/Binn/:/mnt/c/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/:/mnt/c/cliontoolchains/mingw64/bin:/mnt/c/cliontoolchains/gcc-arm-none-eabi-10.3-2021.10/bin:/mnt/c/cliontoolchains/OpenOCD-2023100:/mnt/c/Program Files (x86)/ZeroTier/One/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Inkscape/bin:/mnt/d/Trae/bin:/mnt/c/Users/30586/AppData/Local/Programs/Python/Python312/Scripts/:/mnt/c/Users/30586/AppData/Local/Programs/Python/Python312/:/mnt/c/Program Files/MySQL/MySQL Shell 8.0/bin/:/mnt/c/Users/30586/AppData/Local/Microsoft/WindowsApps:/mnt/d/vscode1/Microsoft VS Code/bin:/mnt/c/Program Files (x86)/serialplot/bin:/mnt/c/Program Files/JetBrains/CLion 2023.2.2/bin:/mnt/c/Windows/System32:/mnt/d/pycharm/PyCharm Community Edition 2024.2.3/bin:/mnt/d/anacnda1/Scripts:/mnt/d/anaconda1:/mnt/c/Users/30586/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/30586/.dotnet/tools:/mnt/d/anaconda1/Library/bin:/mnt/d/Latex/texlive/2024/bin/windows:/mnt/d/Tomcat/tomcat/bin/:/mnt/c/Users/30586/AppData/Roaming/npm:/mnt/d/cursor/resources/app/bin:/mnt/c/Program Files/Inkscape/bin:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-d7bb036b3b.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/lzy/deus_simulation/sentry_ws/build/ros2_livox_simulation'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7890'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', 'VSCODE_WSL_EXT_LOCATION/up:VSCODE_SERVER_TAR/up'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[79.546424] (ros2_livox_simulation) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target ros2_livox\x1b[0m\n'}
+[79.575510] (ros2_livox_simulation) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/ros2_livox.dir/src/livox_points_plugin.cpp.o\x1b[0m\n'}
+[79.576038] (ros2_livox_simulation) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/ros2_livox.dir/src/livox_ode_multiray_shape.cpp.o\x1b[0m\n'}
+[79.588779] (-) TimerEvent: {}
+[79.689072] (-) TimerEvent: {}
+[79.789365] (-) TimerEvent: {}
+[79.889664] (-) TimerEvent: {}
+[79.989936] (-) TimerEvent: {}
+[80.090232] (-) TimerEvent: {}
+[80.190532] (-) TimerEvent: {}
+[80.290855] (-) TimerEvent: {}
+[80.391176] (-) TimerEvent: {}
+[80.491496] (-) TimerEvent: {}
+[80.591799] (-) TimerEvent: {}
+[80.692095] (-) TimerEvent: {}
+[80.792394] (-) TimerEvent: {}
+[80.893025] (-) TimerEvent: {}
+[80.993377] (-) TimerEvent: {}
+[81.093705] (-) TimerEvent: {}
+[81.194059] (-) TimerEvent: {}
+[81.294359] (-) TimerEvent: {}
+[81.394685] (-) TimerEvent: {}
+[81.416903] (ros2_livox_simulation) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/lzy/deus_simulation/sentry_ws/src/livox_laser_simulation_ros2-main/include/ros2_livox/livox_points_plugin.h:14\x1b[m\x1b[K,\n'}
+[81.417146] (ros2_livox_simulation) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/lzy/deus_simulation/sentry_ws/src/livox_laser_simulation_ros2-main/src/livox_points_plugin.cpp:12\x1b[m\x1b[K:\n'}
+[81.417189] (ros2_livox_simulation) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/point_cloud_conversion.hpp:47:6:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K#warning POINT_CLOUD_DEPRECATION_MESSAGE [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wcpp\x07-Wcpp\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[81.417219] (ros2_livox_simulation) StderrLine: {'line': b'   47 | #    \x1b[01;35m\x1b[Kwarning\x1b[m\x1b[K POINT_CLOUD_DEPRECATION_MESSAGE\n'}
+[81.417245] (ros2_livox_simulation) StderrLine: {'line': b'      |      \x1b[01;35m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[81.494821] (-) TimerEvent: {}
+[81.595099] (-) TimerEvent: {}
+[81.695487] (-) TimerEvent: {}
+[81.795745] (-) TimerEvent: {}
+[81.896154] (-) TimerEvent: {}
+[81.996455] (-) TimerEvent: {}
+[82.096768] (-) TimerEvent: {}
+[82.197038] (-) TimerEvent: {}
+[82.297386] (-) TimerEvent: {}
+[82.397765] (-) TimerEvent: {}
+[82.498130] (-) TimerEvent: {}
+[82.598496] (-) TimerEvent: {}
+[82.698881] (-) TimerEvent: {}
+[82.799217] (-) TimerEvent: {}
+[82.899574] (-) TimerEvent: {}
+[82.999929] (-) TimerEvent: {}
+[83.100290] (-) TimerEvent: {}
+[83.200703] (-) TimerEvent: {}
+[83.301145] (-) TimerEvent: {}
+[83.401453] (-) TimerEvent: {}
+[83.501906] (-) TimerEvent: {}
+[83.602322] (-) TimerEvent: {}
+[83.702664] (-) TimerEvent: {}
+[83.802913] (-) TimerEvent: {}
+[83.844319] (ros2_livox_simulation) StderrLine: {'line': b'\x1b[01m\x1b[K/home/lzy/deus_simulation/sentry_ws/src/livox_laser_simulation_ros2-main/src/livox_ode_multiray_shape.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void gazebo::physics::LivoxOdeMultiRayShape::Init()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[83.844528] (ros2_livox_simulation) StderrLine: {'line': b'\x1b[01m\x1b[K/home/lzy/deus_simulation/sentry_ws/src/livox_laser_simulation_ros2-main/src/livox_ode_multiray_shape.cpp:191:12:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[KyawAngle\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[83.844569] (ros2_livox_simulation) StderrLine: {'line': b'  191 |     double \x1b[01;35m\x1b[KyawAngle\x1b[m\x1b[K, pitchAngle;\n'}
+[83.844595] (ros2_livox_simulation) StderrLine: {'line': b'      |            \x1b[01;35m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[83.844654] (ros2_livox_simulation) StderrLine: {'line': b'\x1b[01m\x1b[K/home/lzy/deus_simulation/sentry_ws/src/livox_laser_simulation_ros2-main/src/livox_ode_multiray_shape.cpp:191:22:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[KpitchAngle\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[83.844688] (ros2_livox_simulation) StderrLine: {'line': b'  191 |     double yawAngle, \x1b[01;35m\x1b[KpitchAngle\x1b[m\x1b[K;\n'}
+[83.844723] (ros2_livox_simulation) StderrLine: {'line': b'      |                      \x1b[01;35m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[83.844747] (ros2_livox_simulation) StderrLine: {'line': b'\x1b[01m\x1b[K/home/lzy/deus_simulation/sentry_ws/src/livox_laser_simulation_ros2-main/src/livox_ode_multiray_shape.cpp:193:12:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kvariable \xe2\x80\x98\x1b[01m\x1b[KyDiff\x1b[m\x1b[K\xe2\x80\x99 set but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable\x07-Wunused-but-set-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[83.844773] (ros2_livox_simulation) StderrLine: {'line': b'  193 |     double \x1b[01;35m\x1b[KyDiff\x1b[m\x1b[K;\n'}
+[83.844795] (ros2_livox_simulation) StderrLine: {'line': b'      |            \x1b[01;35m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[83.844817] (ros2_livox_simulation) StderrLine: {'line': b'\x1b[01m\x1b[K/home/lzy/deus_simulation/sentry_ws/src/livox_laser_simulation_ros2-main/src/livox_ode_multiray_shape.cpp:195:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kvariable \xe2\x80\x98\x1b[01m\x1b[KhorzSamples\x1b[m\x1b[K\xe2\x80\x99 set but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable\x07-Wunused-but-set-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[83.844842] (ros2_livox_simulation) StderrLine: {'line': b'  195 |     int \x1b[01;35m\x1b[KhorzSamples\x1b[m\x1b[K = 1;\n'}
+[83.844864] (ros2_livox_simulation) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[83.844886] (ros2_livox_simulation) StderrLine: {'line': b'\x1b[01m\x1b[K/home/lzy/deus_simulation/sentry_ws/src/livox_laser_simulation_ros2-main/src/livox_ode_multiray_shape.cpp:198:12:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kvariable \xe2\x80\x98\x1b[01m\x1b[KpDiff\x1b[m\x1b[K\xe2\x80\x99 set but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable\x07-Wunused-but-set-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[83.844912] (ros2_livox_simulation) StderrLine: {'line': b'  198 |     double \x1b[01;35m\x1b[KpDiff\x1b[m\x1b[K = 0;\n'}
+[83.844934] (ros2_livox_simulation) StderrLine: {'line': b'      |            \x1b[01;35m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[83.844957] (ros2_livox_simulation) StderrLine: {'line': b'\x1b[01m\x1b[K/home/lzy/deus_simulation/sentry_ws/src/livox_laser_simulation_ros2-main/src/livox_ode_multiray_shape.cpp:199:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kvariable \xe2\x80\x98\x1b[01m\x1b[KvertSamples\x1b[m\x1b[K\xe2\x80\x99 set but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable\x07-Wunused-but-set-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[83.844979] (ros2_livox_simulation) StderrLine: {'line': b'  199 |     int \x1b[01;35m\x1b[KvertSamples\x1b[m\x1b[K = 1;\n'}
+[83.845000] (ros2_livox_simulation) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[83.845020] (ros2_livox_simulation) StderrLine: {'line': b'\x1b[01m\x1b[K/home/lzy/deus_simulation/sentry_ws/src/livox_laser_simulation_ros2-main/src/livox_ode_multiray_shape.cpp:203:12:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kvariable \xe2\x80\x98\x1b[01m\x1b[KminRange\x1b[m\x1b[K\xe2\x80\x99 set but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable\x07-Wunused-but-set-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[83.845045] (ros2_livox_simulation) StderrLine: {'line': b'  203 |     double \x1b[01;35m\x1b[KminRange\x1b[m\x1b[K, maxRange;\n'}
+[83.845066] (ros2_livox_simulation) StderrLine: {'line': b'      |            \x1b[01;35m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[83.845087] (ros2_livox_simulation) StderrLine: {'line': b'\x1b[01m\x1b[K/home/lzy/deus_simulation/sentry_ws/src/livox_laser_simulation_ros2-main/src/livox_ode_multiray_shape.cpp:203:22:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kvariable \xe2\x80\x98\x1b[01m\x1b[KmaxRange\x1b[m\x1b[K\xe2\x80\x99 set but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable\x07-Wunused-but-set-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[83.845114] (ros2_livox_simulation) StderrLine: {'line': b'  203 |     double minRange, \x1b[01;35m\x1b[KmaxRange\x1b[m\x1b[K;\n'}
+[83.845135] (ros2_livox_simulation) StderrLine: {'line': b'      |                      \x1b[01;35m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[83.903104] (-) TimerEvent: {}
+[84.003570] (-) TimerEvent: {}
+[84.104153] (-) TimerEvent: {}
+[84.204655] (-) TimerEvent: {}
+[84.305063] (-) TimerEvent: {}
+[84.405463] (-) TimerEvent: {}
+[84.505771] (-) TimerEvent: {}
+[84.606145] (-) TimerEvent: {}
+[84.706514] (-) TimerEvent: {}
+[84.806815] (-) TimerEvent: {}
+[84.907264] (-) TimerEvent: {}
+[85.007643] (-) TimerEvent: {}
+[85.107911] (-) TimerEvent: {}
+[85.208373] (-) TimerEvent: {}
+[85.308846] (-) TimerEvent: {}
+[85.409246] (-) TimerEvent: {}
+[85.509551] (-) TimerEvent: {}
+[85.609850] (-) TimerEvent: {}
+[85.710298] (-) TimerEvent: {}
+[85.810629] (-) TimerEvent: {}
+[85.911038] (-) TimerEvent: {}
+[86.011367] (-) TimerEvent: {}
+[86.111666] (-) TimerEvent: {}
+[86.211941] (-) TimerEvent: {}
+[86.312234] (-) TimerEvent: {}
+[86.412675] (-) TimerEvent: {}
+[86.513007] (-) TimerEvent: {}
+[86.613354] (-) TimerEvent: {}
+[86.713657] (-) TimerEvent: {}
+[86.739978] (ros2_livox_simulation) StderrLine: {'line': b'\x1b[01m\x1b[K/home/lzy/deus_simulation/sentry_ws/src/livox_laser_simulation_ros2-main/src/livox_points_plugin.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void gazebo::LivoxPointsPlugin::OnNewLaserScans()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[86.740159] (ros2_livox_simulation) StderrLine: {'line': b'\x1b[01m\x1b[K/home/lzy/deus_simulation/sentry_ws/src/livox_laser_simulation_ros2-main/src/livox_points_plugin.cpp:214:22:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kbool sensor_msgs::convertPointCloudToPointCloud2(const PointCloud&, sensor_msgs::msg::PointCloud2&)\x1b[m\x1b[K\xe2\x80\x99 is deprecated: PointCloud is deprecated as of Foxy in favor of sensor_msgs/PointCloud2. [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations\x07-Wdeprecated-declarations\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[86.740207] (ros2_livox_simulation) StderrLine: {'line': b'  214 |         sensor_msgs::\x1b[01;35m\x1b[KconvertPointCloudToPointCloud2\x1b[m\x1b[K(cloud, cloud2);\n'}
+[86.740234] (ros2_livox_simulation) StderrLine: {'line': b'      |                      \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[86.740260] (ros2_livox_simulation) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/lzy/deus_simulation/sentry_ws/src/livox_laser_simulation_ros2-main/include/ros2_livox/livox_points_plugin.h:14\x1b[m\x1b[K,\n'}
+[86.740283] (ros2_livox_simulation) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/lzy/deus_simulation/sentry_ws/src/livox_laser_simulation_ros2-main/src/livox_points_plugin.cpp:12\x1b[m\x1b[K:\n'}
+[86.740312] (ros2_livox_simulation) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/point_cloud_conversion.hpp:81:20:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[86.740333] (ros2_livox_simulation) StderrLine: {'line': b'   81 | static inline bool \x1b[01;36m\x1b[KconvertPointCloudToPointCloud2\x1b[m\x1b[K(\n'}
+[86.740356] (ros2_livox_simulation) StderrLine: {'line': b'      |                    \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[86.740377] (ros2_livox_simulation) StderrLine: {'line': b'\x1b[01m\x1b[K/home/lzy/deus_simulation/sentry_ws/src/livox_laser_simulation_ros2-main/src/livox_points_plugin.cpp:214:52:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kbool sensor_msgs::convertPointCloudToPointCloud2(const PointCloud&, sensor_msgs::msg::PointCloud2&)\x1b[m\x1b[K\xe2\x80\x99 is deprecated: PointCloud is deprecated as of Foxy in favor of sensor_msgs/PointCloud2. [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations\x07-Wdeprecated-declarations\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[86.740400] (ros2_livox_simulation) StderrLine: {'line': b'  214 |         \x1b[01;35m\x1b[Ksensor_msgs::convertPointCloudToPointCloud2(cloud, cloud2)\x1b[m\x1b[K;\n'}
+[86.740422] (ros2_livox_simulation) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[86.740443] (ros2_livox_simulation) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/lzy/deus_simulation/sentry_ws/src/livox_laser_simulation_ros2-main/include/ros2_livox/livox_points_plugin.h:14\x1b[m\x1b[K,\n'}
+[86.740464] (ros2_livox_simulation) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/lzy/deus_simulation/sentry_ws/src/livox_laser_simulation_ros2-main/src/livox_points_plugin.cpp:12\x1b[m\x1b[K:\n'}
+[86.740484] (ros2_livox_simulation) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/point_cloud_conversion.hpp:81:20:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[86.740504] (ros2_livox_simulation) StderrLine: {'line': b'   81 | static inline bool \x1b[01;36m\x1b[KconvertPointCloudToPointCloud2\x1b[m\x1b[K(\n'}
+[86.740523] (ros2_livox_simulation) StderrLine: {'line': b'      |                    \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[86.813747] (-) TimerEvent: {}
+[86.914049] (-) TimerEvent: {}
+[87.014319] (-) TimerEvent: {}
+[87.114632] (-) TimerEvent: {}
+[87.214913] (-) TimerEvent: {}
+[87.315148] (-) TimerEvent: {}
+[87.415430] (-) TimerEvent: {}
+[87.515869] (-) TimerEvent: {}
+[87.616141] (-) TimerEvent: {}
+[87.716409] (-) TimerEvent: {}
+[87.816701] (-) TimerEvent: {}
+[87.917127] (-) TimerEvent: {}
+[88.017487] (-) TimerEvent: {}
+[88.117789] (-) TimerEvent: {}
+[88.218191] (-) TimerEvent: {}
+[88.318502] (-) TimerEvent: {}
+[88.418824] (-) TimerEvent: {}
+[88.519100] (-) TimerEvent: {}
+[88.619346] (-) TimerEvent: {}
+[88.719677] (-) TimerEvent: {}
+[88.820017] (-) TimerEvent: {}
+[88.920335] (-) TimerEvent: {}
+[89.020611] (-) TimerEvent: {}
+[89.120907] (-) TimerEvent: {}
+[89.221272] (-) TimerEvent: {}
+[89.321518] (-) TimerEvent: {}
+[89.421783] (-) TimerEvent: {}
+[89.522061] (-) TimerEvent: {}
+[89.622306] (-) TimerEvent: {}
+[89.722576] (-) TimerEvent: {}
+[89.822880] (-) TimerEvent: {}
+[89.868186] (ros2_livox_simulation) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX shared library libros2_livox.so\x1b[0m\n'}
+[89.922946] (-) TimerEvent: {}
+[90.023217] (-) TimerEvent: {}
+[90.123522] (-) TimerEvent: {}
+[90.223853] (-) TimerEvent: {}
+[90.324163] (-) TimerEvent: {}
+[90.424490] (-) TimerEvent: {}
+[90.491444] (ros2_livox_simulation) StdoutLine: {'line': b'[100%] Built target ros2_livox\n'}
+[90.498193] (ros2_livox_simulation) CommandEnded: {'returncode': 0}
+[90.499008] (ros2_livox_simulation) JobProgress: {'identifier': 'ros2_livox_simulation', 'progress': 'install'}
+[90.506066] (ros2_livox_simulation) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/lzy/deus_simulation/sentry_ws/build/ros2_livox_simulation'], 'cwd': '/home/lzy/deus_simulation/sentry_ws/build/ros2_livox_simulation', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7890'), ('no_proxy', '127.0.0.1,192.168.*,172.31.*,172.30.*,172.29.*,172.28.*,172.27.*,172.26.*,172.25.*,172.24.*,172.23.*,172.22.*,172.21.*,172.20.*,172.19.*,172.18.*,172.17.*,172.16.*,10.*,127.*,localhost,<local>'), ('USER', 'lzy'), ('GIT_ASKPASS', '/home/lzy/.vscode-server/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/lzy'), ('OLDPWD', '/home/lzy/deus_simulation/sentry_ws/src/livox_ros_driver2'), ('TERM_PROGRAM_VERSION', '1.114.0'), ('NO_PROXY', '127.0.0.1,192.168.*,172.31.*,172.30.*,172.29.*,172.28.*,172.27.*,172.26.*,172.25.*,172.24.*,172.23.*,172.22.*,172.21.*,172.20.*,172.19.*,172.18.*,172.17.*,172.16.*,10.*,127.*,localhost,<local>'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-1e0691d0-30c9-4ee3-ba88-152eae2cea82.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/lzy/.vscode-server/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/lzy/.vscode-server/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('WSL_DISTRO_NAME', 'Ubuntu_2204'), ('WAYLAND_DISPLAY', 'wayland-0'), ('https_proxy', 'http://127.0.0.1:7890'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'lzy'), ('NAME', 'hjhsnaozi'), ('WSL_INTEROP', '/run/WSL/702_interop'), ('http_proxy', 'http://127.0.0.1:7890'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/lzy/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/lzy/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/lzy/.vscode-server/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/bin/remote-cli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/d/vscode1/Microsoft VS Code:/mnt/d/cursor/resources/app/bin:/mnt/d/VMware/bin/:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.4/bin:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.4/libnvvp:/mnt/c/Program Files/Common Files/Oracle/Java/javapath:/mnt/c/Program Files/Microsoft MPI/Bin/:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/:/mnt/c/Program Files/CMake/bin:/mnt/c/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/160/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/160/DTS/Binn/:/mnt/c/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/:/mnt/c/cliontoolchains/mingw64/bin:/mnt/c/cliontoolchains/gcc-arm-none-eabi-10.3-2021.10/bin:/mnt/c/cliontoolchains/OpenOCD-2023100:/mnt/c/Program Files (x86)/ZeroTier/One/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Inkscape/bin:/mnt/d/Trae/bin:/mnt/c/Users/30586/AppData/Local/Programs/Python/Python312/Scripts/:/mnt/c/Users/30586/AppData/Local/Programs/Python/Python312/:/mnt/c/Program Files/MySQL/MySQL Shell 8.0/bin/:/mnt/c/Users/30586/AppData/Local/Microsoft/WindowsApps:/mnt/d/vscode1/Microsoft VS Code/bin:/mnt/c/Program Files (x86)/serialplot/bin:/mnt/c/Program Files/JetBrains/CLion 2023.2.2/bin:/mnt/c/Windows/System32:/mnt/d/pycharm/PyCharm Community Edition 2024.2.3/bin:/mnt/d/anacnda1/Scripts:/mnt/d/anaconda1:/mnt/c/Users/30586/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/30586/.dotnet/tools:/mnt/d/anaconda1/Library/bin:/mnt/d/Latex/texlive/2024/bin/windows:/mnt/d/Tomcat/tomcat/bin/:/mnt/c/Users/30586/AppData/Roaming/npm:/mnt/d/cursor/resources/app/bin:/mnt/c/Program Files/Inkscape/bin:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-d7bb036b3b.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/lzy/deus_simulation/sentry_ws/build/ros2_livox_simulation'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7890'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', 'VSCODE_WSL_EXT_LOCATION/up:VSCODE_SERVER_TAR/up'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[90.510000] (ros2_livox_simulation) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[90.510098] (ros2_livox_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/include\n'}
+[90.510134] (ros2_livox_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/include/ros2_livox\n'}
+[90.510214] (ros2_livox_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/include/ros2_livox/livox_ode_multiray_shape.h\n'}
+[90.510288] (ros2_livox_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/include/ros2_livox/csv_reader.hpp\n'}
+[90.510361] (ros2_livox_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/include/ros2_livox/livox_points_plugin.h\n'}
+[90.510470] (ros2_livox_simulation) StdoutLine: {'line': b'-- Installing: /home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/lib/libros2_livox.so\n'}
+[90.513393] (ros2_livox_simulation) StdoutLine: {'line': b'-- Set runtime path of "/home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/lib/libros2_livox.so" to ""\n'}
+[90.513470] (ros2_livox_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/environment/library_path.sh\n'}
+[90.513575] (ros2_livox_simulation) StdoutLine: {'line': b'-- Installing: /home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/environment/library_path.dsv\n'}
+[90.513660] (ros2_livox_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/scan_mode/mid40.csv\n'}
+[90.513776] (ros2_livox_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/scan_mode/mid70.csv\n'}
+[90.513931] (ros2_livox_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/scan_mode/mid360.csv\n'}
+[90.514005] (ros2_livox_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/scan_mode/tele.csv\n'}
+[90.514105] (ros2_livox_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/scan_mode/horizon.csv\n'}
+[90.514178] (ros2_livox_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/scan_mode/HAP.csv\n'}
+[90.514277] (ros2_livox_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/scan_mode/avia.csv\n'}
+[90.514308] (ros2_livox_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/urdf/mid40.xacro\n'}
+[90.514332] (ros2_livox_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/urdf/mid70.xacro\n'}
+[90.514368] (ros2_livox_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/urdf/mid360.xacro\n'}
+[90.514439] (ros2_livox_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/urdf/tele.xacro\n'}
+[90.514512] (ros2_livox_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/urdf/horizon.xacro\n'}
+[90.514586] (ros2_livox_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/urdf/HAP.xacro\n'}
+[90.514658] (ros2_livox_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/urdf/avia.xacro\n'}
+[90.514731] (ros2_livox_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/share/ament_index/resource_index/package_run_dependencies/ros2_livox_simulation\n'}
+[90.514804] (ros2_livox_simulation) StdoutLine: {'line': b'-- Installing: /home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/share/ament_index/resource_index/parent_prefix_path/ros2_livox_simulation\n'}
+[90.514875] (ros2_livox_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/environment/ament_prefix_path.sh\n'}
+[90.514947] (ros2_livox_simulation) StdoutLine: {'line': b'-- Installing: /home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/environment/ament_prefix_path.dsv\n'}
+[90.514988] (ros2_livox_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/environment/path.sh\n'}
+[90.515059] (ros2_livox_simulation) StdoutLine: {'line': b'-- Installing: /home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/environment/path.dsv\n'}
+[90.515170] (ros2_livox_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/local_setup.bash\n'}
+[90.515299] (ros2_livox_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/local_setup.sh\n'}
+[90.515331] (ros2_livox_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/local_setup.zsh\n'}
+[90.515355] (ros2_livox_simulation) StdoutLine: {'line': b'-- Installing: /home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/local_setup.dsv\n'}
+[90.515379] (ros2_livox_simulation) StdoutLine: {'line': b'-- Installing: /home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/package.dsv\n'}
+[90.515401] (ros2_livox_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/share/ament_index/resource_index/packages/ros2_livox_simulation\n'}
+[90.515426] (ros2_livox_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[90.515447] (ros2_livox_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/cmake/ros2_livox_simulationConfig.cmake\n'}
+[90.515493] (ros2_livox_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/cmake/ros2_livox_simulationConfig-version.cmake\n'}
+[90.515565] (ros2_livox_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/package.xml\n'}
+[90.516858] (ros2_livox_simulation) CommandEnded: {'returncode': 0}
+[90.524599] (-) TimerEvent: {}
+[90.534042] (ros2_livox_simulation) JobEnded: {'identifier': 'ros2_livox_simulation', 'rc': 0}
+[90.535508] (deus_simulation) JobStarted: {'identifier': 'deus_simulation'}
+[90.624694] (-) TimerEvent: {}
+[90.688268] (deus_simulation) JobProgress: {'identifier': 'deus_simulation', 'progress': 'cmake'}
+[90.688828] (deus_simulation) Command: {'cmd': ['/usr/bin/cmake', '/home/lzy/deus_simulation/sentry_ws/src/DEUS_simulation', '-DCMAKE_INSTALL_PREFIX=/home/lzy/deus_simulation/sentry_ws/install/deus_simulation'], 'cwd': '/home/lzy/deus_simulation/sentry_ws/build/deus_simulation', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7890'), ('no_proxy', '127.0.0.1,192.168.*,172.31.*,172.30.*,172.29.*,172.28.*,172.27.*,172.26.*,172.25.*,172.24.*,172.23.*,172.22.*,172.21.*,172.20.*,172.19.*,172.18.*,172.17.*,172.16.*,10.*,127.*,localhost,<local>'), ('USER', 'lzy'), ('GIT_ASKPASS', '/home/lzy/.vscode-server/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/lzy'), ('OLDPWD', '/home/lzy/deus_simulation/sentry_ws/src/livox_ros_driver2'), ('TERM_PROGRAM_VERSION', '1.114.0'), ('NO_PROXY', '127.0.0.1,192.168.*,172.31.*,172.30.*,172.29.*,172.28.*,172.27.*,172.26.*,172.25.*,172.24.*,172.23.*,172.22.*,172.21.*,172.20.*,172.19.*,172.18.*,172.17.*,172.16.*,10.*,127.*,localhost,<local>'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-1e0691d0-30c9-4ee3-ba88-152eae2cea82.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/lzy/.vscode-server/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/lzy/.vscode-server/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('WSL_DISTRO_NAME', 'Ubuntu_2204'), ('WAYLAND_DISPLAY', 'wayland-0'), ('https_proxy', 'http://127.0.0.1:7890'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'lzy'), ('NAME', 'hjhsnaozi'), ('WSL_INTEROP', '/run/WSL/702_interop'), ('http_proxy', 'http://127.0.0.1:7890'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/lzy/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/lzy/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/lzy/.vscode-server/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/bin/remote-cli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/d/vscode1/Microsoft VS Code:/mnt/d/cursor/resources/app/bin:/mnt/d/VMware/bin/:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.4/bin:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.4/libnvvp:/mnt/c/Program Files/Common Files/Oracle/Java/javapath:/mnt/c/Program Files/Microsoft MPI/Bin/:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/:/mnt/c/Program Files/CMake/bin:/mnt/c/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/160/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/160/DTS/Binn/:/mnt/c/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/:/mnt/c/cliontoolchains/mingw64/bin:/mnt/c/cliontoolchains/gcc-arm-none-eabi-10.3-2021.10/bin:/mnt/c/cliontoolchains/OpenOCD-2023100:/mnt/c/Program Files (x86)/ZeroTier/One/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Inkscape/bin:/mnt/d/Trae/bin:/mnt/c/Users/30586/AppData/Local/Programs/Python/Python312/Scripts/:/mnt/c/Users/30586/AppData/Local/Programs/Python/Python312/:/mnt/c/Program Files/MySQL/MySQL Shell 8.0/bin/:/mnt/c/Users/30586/AppData/Local/Microsoft/WindowsApps:/mnt/d/vscode1/Microsoft VS Code/bin:/mnt/c/Program Files (x86)/serialplot/bin:/mnt/c/Program Files/JetBrains/CLion 2023.2.2/bin:/mnt/c/Windows/System32:/mnt/d/pycharm/PyCharm Community Edition 2024.2.3/bin:/mnt/d/anacnda1/Scripts:/mnt/d/anaconda1:/mnt/c/Users/30586/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/30586/.dotnet/tools:/mnt/d/anaconda1/Library/bin:/mnt/d/Latex/texlive/2024/bin/windows:/mnt/d/Tomcat/tomcat/bin/:/mnt/c/Users/30586/AppData/Roaming/npm:/mnt/d/cursor/resources/app/bin:/mnt/c/Program Files/Inkscape/bin:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-d7bb036b3b.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/lzy/deus_simulation/sentry_ws/build/deus_simulation'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7890'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', 'VSCODE_WSL_EXT_LOCATION/up:VSCODE_SERVER_TAR/up'), ('CMAKE_PREFIX_PATH', '/home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation:/opt/ros/humble')]), 'shell': False}
+[90.696084] (deus_simulation) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[90.724791] (-) TimerEvent: {}
+[90.766540] (deus_simulation) StdoutLine: {'line': b'-- Found ros2_livox_simulation: 0.0.0 (/home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/cmake)\n'}
+[90.799745] (deus_simulation) StdoutLine: {'line': b'-- Configuring done\n'}
+[90.801156] (deus_simulation) StdoutLine: {'line': b'-- Generating done\n'}
+[90.802167] (deus_simulation) StdoutLine: {'line': b'-- Build files have been written to: /home/lzy/deus_simulation/sentry_ws/build/deus_simulation\n'}
+[90.803982] (deus_simulation) CommandEnded: {'returncode': 0}
+[90.804432] (deus_simulation) JobProgress: {'identifier': 'deus_simulation', 'progress': 'build'}
+[90.805091] (deus_simulation) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/lzy/deus_simulation/sentry_ws/build/deus_simulation', '--', '-j20', '-l20'], 'cwd': '/home/lzy/deus_simulation/sentry_ws/build/deus_simulation', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7890'), ('no_proxy', '127.0.0.1,192.168.*,172.31.*,172.30.*,172.29.*,172.28.*,172.27.*,172.26.*,172.25.*,172.24.*,172.23.*,172.22.*,172.21.*,172.20.*,172.19.*,172.18.*,172.17.*,172.16.*,10.*,127.*,localhost,<local>'), ('USER', 'lzy'), ('GIT_ASKPASS', '/home/lzy/.vscode-server/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/lzy'), ('OLDPWD', '/home/lzy/deus_simulation/sentry_ws/src/livox_ros_driver2'), ('TERM_PROGRAM_VERSION', '1.114.0'), ('NO_PROXY', '127.0.0.1,192.168.*,172.31.*,172.30.*,172.29.*,172.28.*,172.27.*,172.26.*,172.25.*,172.24.*,172.23.*,172.22.*,172.21.*,172.20.*,172.19.*,172.18.*,172.17.*,172.16.*,10.*,127.*,localhost,<local>'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-1e0691d0-30c9-4ee3-ba88-152eae2cea82.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/lzy/.vscode-server/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/lzy/.vscode-server/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('WSL_DISTRO_NAME', 'Ubuntu_2204'), ('WAYLAND_DISPLAY', 'wayland-0'), ('https_proxy', 'http://127.0.0.1:7890'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'lzy'), ('NAME', 'hjhsnaozi'), ('WSL_INTEROP', '/run/WSL/702_interop'), ('http_proxy', 'http://127.0.0.1:7890'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/lzy/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/lzy/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/lzy/.vscode-server/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/bin/remote-cli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/d/vscode1/Microsoft VS Code:/mnt/d/cursor/resources/app/bin:/mnt/d/VMware/bin/:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.4/bin:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.4/libnvvp:/mnt/c/Program Files/Common Files/Oracle/Java/javapath:/mnt/c/Program Files/Microsoft MPI/Bin/:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/:/mnt/c/Program Files/CMake/bin:/mnt/c/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/160/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/160/DTS/Binn/:/mnt/c/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/:/mnt/c/cliontoolchains/mingw64/bin:/mnt/c/cliontoolchains/gcc-arm-none-eabi-10.3-2021.10/bin:/mnt/c/cliontoolchains/OpenOCD-2023100:/mnt/c/Program Files (x86)/ZeroTier/One/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Inkscape/bin:/mnt/d/Trae/bin:/mnt/c/Users/30586/AppData/Local/Programs/Python/Python312/Scripts/:/mnt/c/Users/30586/AppData/Local/Programs/Python/Python312/:/mnt/c/Program Files/MySQL/MySQL Shell 8.0/bin/:/mnt/c/Users/30586/AppData/Local/Microsoft/WindowsApps:/mnt/d/vscode1/Microsoft VS Code/bin:/mnt/c/Program Files (x86)/serialplot/bin:/mnt/c/Program Files/JetBrains/CLion 2023.2.2/bin:/mnt/c/Windows/System32:/mnt/d/pycharm/PyCharm Community Edition 2024.2.3/bin:/mnt/d/anacnda1/Scripts:/mnt/d/anaconda1:/mnt/c/Users/30586/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/30586/.dotnet/tools:/mnt/d/anaconda1/Library/bin:/mnt/d/Latex/texlive/2024/bin/windows:/mnt/d/Tomcat/tomcat/bin/:/mnt/c/Users/30586/AppData/Roaming/npm:/mnt/d/cursor/resources/app/bin:/mnt/c/Program Files/Inkscape/bin:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-d7bb036b3b.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/lzy/deus_simulation/sentry_ws/build/deus_simulation'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7890'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', 'VSCODE_WSL_EXT_LOCATION/up:VSCODE_SERVER_TAR/up'), ('CMAKE_PREFIX_PATH', '/home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation:/opt/ros/humble')]), 'shell': False}
+[90.824899] (-) TimerEvent: {}
+[90.825499] (deus_simulation) CommandEnded: {'returncode': 0}
+[90.826806] (deus_simulation) JobProgress: {'identifier': 'deus_simulation', 'progress': 'install'}
+[90.826872] (deus_simulation) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/lzy/deus_simulation/sentry_ws/build/deus_simulation'], 'cwd': '/home/lzy/deus_simulation/sentry_ws/build/deus_simulation', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7890'), ('no_proxy', '127.0.0.1,192.168.*,172.31.*,172.30.*,172.29.*,172.28.*,172.27.*,172.26.*,172.25.*,172.24.*,172.23.*,172.22.*,172.21.*,172.20.*,172.19.*,172.18.*,172.17.*,172.16.*,10.*,127.*,localhost,<local>'), ('USER', 'lzy'), ('GIT_ASKPASS', '/home/lzy/.vscode-server/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/lzy'), ('OLDPWD', '/home/lzy/deus_simulation/sentry_ws/src/livox_ros_driver2'), ('TERM_PROGRAM_VERSION', '1.114.0'), ('NO_PROXY', '127.0.0.1,192.168.*,172.31.*,172.30.*,172.29.*,172.28.*,172.27.*,172.26.*,172.25.*,172.24.*,172.23.*,172.22.*,172.21.*,172.20.*,172.19.*,172.18.*,172.17.*,172.16.*,10.*,127.*,localhost,<local>'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-1e0691d0-30c9-4ee3-ba88-152eae2cea82.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/lzy/.vscode-server/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/lzy/.vscode-server/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('WSL_DISTRO_NAME', 'Ubuntu_2204'), ('WAYLAND_DISPLAY', 'wayland-0'), ('https_proxy', 'http://127.0.0.1:7890'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'lzy'), ('NAME', 'hjhsnaozi'), ('WSL_INTEROP', '/run/WSL/702_interop'), ('http_proxy', 'http://127.0.0.1:7890'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/lzy/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/lzy/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/lzy/.vscode-server/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/bin/remote-cli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/d/vscode1/Microsoft VS Code:/mnt/d/cursor/resources/app/bin:/mnt/d/VMware/bin/:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.4/bin:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.4/libnvvp:/mnt/c/Program Files/Common Files/Oracle/Java/javapath:/mnt/c/Program Files/Microsoft MPI/Bin/:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/:/mnt/c/Program Files/CMake/bin:/mnt/c/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/160/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/160/DTS/Binn/:/mnt/c/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/:/mnt/c/cliontoolchains/mingw64/bin:/mnt/c/cliontoolchains/gcc-arm-none-eabi-10.3-2021.10/bin:/mnt/c/cliontoolchains/OpenOCD-2023100:/mnt/c/Program Files (x86)/ZeroTier/One/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Inkscape/bin:/mnt/d/Trae/bin:/mnt/c/Users/30586/AppData/Local/Programs/Python/Python312/Scripts/:/mnt/c/Users/30586/AppData/Local/Programs/Python/Python312/:/mnt/c/Program Files/MySQL/MySQL Shell 8.0/bin/:/mnt/c/Users/30586/AppData/Local/Microsoft/WindowsApps:/mnt/d/vscode1/Microsoft VS Code/bin:/mnt/c/Program Files (x86)/serialplot/bin:/mnt/c/Program Files/JetBrains/CLion 2023.2.2/bin:/mnt/c/Windows/System32:/mnt/d/pycharm/PyCharm Community Edition 2024.2.3/bin:/mnt/d/anacnda1/Scripts:/mnt/d/anaconda1:/mnt/c/Users/30586/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/30586/.dotnet/tools:/mnt/d/anaconda1/Library/bin:/mnt/d/Latex/texlive/2024/bin/windows:/mnt/d/Tomcat/tomcat/bin/:/mnt/c/Users/30586/AppData/Roaming/npm:/mnt/d/cursor/resources/app/bin:/mnt/c/Program Files/Inkscape/bin:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-d7bb036b3b.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/lzy/deus_simulation/sentry_ws/build/deus_simulation'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7890'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', 'VSCODE_WSL_EXT_LOCATION/up:VSCODE_SERVER_TAR/up'), ('CMAKE_PREFIX_PATH', '/home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation:/opt/ros/humble')]), 'shell': False}
+[90.830679] (deus_simulation) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[90.830764] (deus_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/launch\n'}
+[90.830853] (deus_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/launch/1.launch.py\n'}
+[90.830908] (deus_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/launch/model.launch.py\n'}
+[90.830935] (deus_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/urdf\n'}
+[90.830959] (deus_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/urdf/sentry_bot.urdf\n'}
+[90.831089] (deus_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/xacro\n'}
+[90.831173] (deus_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/xacro/sentry_bot.xacro\n'}
+[90.831204] (deus_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/ament_index/resource_index/package_run_dependencies/deus_simulation\n'}
+[90.831238] (deus_simulation) StdoutLine: {'line': b'-- Installing: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/ament_index/resource_index/parent_prefix_path/deus_simulation\n'}
+[90.831416] (deus_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/environment/ament_prefix_path.sh\n'}
+[90.831464] (deus_simulation) StdoutLine: {'line': b'-- Installing: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/environment/ament_prefix_path.dsv\n'}
+[90.831589] (deus_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/environment/path.sh\n'}
+[90.831617] (deus_simulation) StdoutLine: {'line': b'-- Installing: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/environment/path.dsv\n'}
+[90.831671] (deus_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/local_setup.bash\n'}
+[90.831698] (deus_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/local_setup.sh\n'}
+[90.831743] (deus_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/local_setup.zsh\n'}
+[90.831833] (deus_simulation) StdoutLine: {'line': b'-- Installing: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/local_setup.dsv\n'}
+[90.831885] (deus_simulation) StdoutLine: {'line': b'-- Installing: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/package.dsv\n'}
+[90.831910] (deus_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/ament_index/resource_index/packages/deus_simulation\n'}
+[90.831933] (deus_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/cmake/deus_simulationConfig.cmake\n'}
+[90.831953] (deus_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/cmake/deus_simulationConfig-version.cmake\n'}
+[90.831975] (deus_simulation) StdoutLine: {'line': b'-- Up-to-date: /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/package.xml\n'}
+[90.833037] (deus_simulation) CommandEnded: {'returncode': 0}
+[90.840970] (deus_simulation) JobEnded: {'identifier': 'deus_simulation', 'rc': 0}
+[90.841730] (-) EventReactorShutdown: {}

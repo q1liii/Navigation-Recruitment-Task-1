@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/lzy/sentry_ws/src/livox_laser_simulation_ros2-main
+CMAKE_SOURCE_DIR = /home/lzy/deus_simulation/sentry_ws/src/livox_laser_simulation_ros2-main
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/lzy/sentry_ws/build/ros2_livox_simulation
+CMAKE_BINARY_DIR = /home/lzy/deus_simulation/sentry_ws/build/ros2_livox_simulation
 
 # Utility rule file for ros2_livox_simulation_uninstall.
 
@@ -67,7 +67,7 @@ include CMakeFiles/ros2_livox_simulation_uninstall.dir/compiler_depend.make
 include CMakeFiles/ros2_livox_simulation_uninstall.dir/progress.make
 
 CMakeFiles/ros2_livox_simulation_uninstall:
-	/usr/bin/cmake -P /home/lzy/sentry_ws/build/ros2_livox_simulation/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
+	/usr/bin/cmake -P /home/lzy/deus_simulation/sentry_ws/build/ros2_livox_simulation/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
 
 ros2_livox_simulation_uninstall: CMakeFiles/ros2_livox_simulation_uninstall
 ros2_livox_simulation_uninstall: CMakeFiles/ros2_livox_simulation_uninstall.dir/build.make
@@ -82,6 +82,6 @@ CMakeFiles/ros2_livox_simulation_uninstall.dir/clean:
 .PHONY : CMakeFiles/ros2_livox_simulation_uninstall.dir/clean
 
 CMakeFiles/ros2_livox_simulation_uninstall.dir/depend:
-	cd /home/lzy/sentry_ws/build/ros2_livox_simulation && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/lzy/sentry_ws/src/livox_laser_simulation_ros2-main /home/lzy/sentry_ws/src/livox_laser_simulation_ros2-main /home/lzy/sentry_ws/build/ros2_livox_simulation /home/lzy/sentry_ws/build/ros2_livox_simulation /home/lzy/sentry_ws/build/ros2_livox_simulation/CMakeFiles/ros2_livox_simulation_uninstall.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/lzy/deus_simulation/sentry_ws/build/ros2_livox_simulation && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/lzy/deus_simulation/sentry_ws/src/livox_laser_simulation_ros2-main /home/lzy/deus_simulation/sentry_ws/src/livox_laser_simulation_ros2-main /home/lzy/deus_simulation/sentry_ws/build/ros2_livox_simulation /home/lzy/deus_simulation/sentry_ws/build/ros2_livox_simulation /home/lzy/deus_simulation/sentry_ws/build/ros2_livox_simulation/CMakeFiles/ros2_livox_simulation_uninstall.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/ros2_livox_simulation_uninstall.dir/depend
 

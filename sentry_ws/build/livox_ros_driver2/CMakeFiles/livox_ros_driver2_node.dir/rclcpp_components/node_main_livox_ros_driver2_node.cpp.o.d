@@ -1,5 +1,5 @@
 CMakeFiles/livox_ros_driver2_node.dir/rclcpp_components/node_main_livox_ros_driver2_node.cpp.o: \
- /home/lzy/sentry_ws/build/livox_ros_driver2/rclcpp_components/node_main_livox_ros_driver2_node.cpp \
+ /home/lzy/deus_simulation/sentry_ws/build/livox_ros_driver2/rclcpp_components/node_main_livox_ros_driver2_node.cpp \
  /usr/include/stdc-predef.h /usr/include/c++/11/memory \
  /usr/include/c++/11/bits/stl_algobase.h \
  /usr/include/x86_64-linux-gnu/c++/11/bits/c++config.h \

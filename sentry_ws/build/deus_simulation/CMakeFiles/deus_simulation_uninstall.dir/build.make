@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/lzy/sentry_ws/src/DEUS_simulation
+CMAKE_SOURCE_DIR = /home/lzy/deus_simulation/sentry_ws/src/DEUS_simulation
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/lzy/sentry_ws/build/deus_simulation
+CMAKE_BINARY_DIR = /home/lzy/deus_simulation/sentry_ws/build/deus_simulation
 
 # Utility rule file for deus_simulation_uninstall.
 
@@ -67,7 +67,7 @@ include CMakeFiles/deus_simulation_uninstall.dir/compiler_depend.make
 include CMakeFiles/deus_simulation_uninstall.dir/progress.make
 
 CMakeFiles/deus_simulation_uninstall:
-	/usr/bin/cmake -P /home/lzy/sentry_ws/build/deus_simulation/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
+	/usr/bin/cmake -P /home/lzy/deus_simulation/sentry_ws/build/deus_simulation/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
 
 deus_simulation_uninstall: CMakeFiles/deus_simulation_uninstall
 deus_simulation_uninstall: CMakeFiles/deus_simulation_uninstall.dir/build.make
@@ -82,6 +82,6 @@ CMakeFiles/deus_simulation_uninstall.dir/clean:
 .PHONY : CMakeFiles/deus_simulation_uninstall.dir/clean
 
 CMakeFiles/deus_simulation_uninstall.dir/depend:
-	cd /home/lzy/sentry_ws/build/deus_simulation && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/lzy/sentry_ws/src/DEUS_simulation /home/lzy/sentry_ws/src/DEUS_simulation /home/lzy/sentry_ws/build/deus_simulation /home/lzy/sentry_ws/build/deus_simulation /home/lzy/sentry_ws/build/deus_simulation/CMakeFiles/deus_simulation_uninstall.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/lzy/deus_simulation/sentry_ws/build/deus_simulation && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/lzy/deus_simulation/sentry_ws/src/DEUS_simulation /home/lzy/deus_simulation/sentry_ws/src/DEUS_simulation /home/lzy/deus_simulation/sentry_ws/build/deus_simulation /home/lzy/deus_simulation/sentry_ws/build/deus_simulation /home/lzy/deus_simulation/sentry_ws/build/deus_simulation/CMakeFiles/deus_simulation_uninstall.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/deus_simulation_uninstall.dir/depend
 

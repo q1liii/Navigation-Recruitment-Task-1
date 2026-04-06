@@ -1,0 +1,122 @@
+[0.007s] Invoking command in '/home/lzy/deus_simulation/sentry_ws/build/ros2_livox_simulation': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/lzy/deus_simulation/sentry_ws/src/livox_laser_simulation_ros2-main -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DCMAKE_INSTALL_PREFIX=/home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation
+[0.162s] -- The C compiler identification is GNU 11.4.0
+[0.896s] -- The CXX compiler identification is GNU 11.4.0
+[1.431s] -- Detecting C compiler ABI info
+[1.619s] -- Detecting C compiler ABI info - done
+[1.623s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.623s] -- Detecting C compile features
+[1.623s] -- Detecting C compile features - done
+[1.625s] -- Detecting CXX compiler ABI info
+[1.794s] -- Detecting CXX compiler ABI info - done
+[1.798s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.798s] -- Detecting CXX compile features
+[1.798s] -- Detecting CXX compile features - done
+[1.799s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.880s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.925s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[2.139s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.141s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.145s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.150s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.158s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.180s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[2.181s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[4.157s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[6.759s] -- Found FastRTPS: /opt/ros/humble/include  
+[11.812s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[11.816s] -- Looking for pthread.h
+[11.974s] -- Looking for pthread.h - found
+[11.974s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[12.122s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[12.122s] -- Found Threads: TRUE  
+[12.149s] -- Found gazebo_dev: 3.9.0 (/opt/ros/humble/share/gazebo_dev/cmake)
+[12.152s] -- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") 
+[12.153s] -- Checking for module 'bullet>=2.82'
+[12.159s] --   Found bullet, version 3.05
+[12.292s] -- Found fcl: /usr/include (found suitable version "0.7.0", minimum required is "0.5.0") 
+[12.318s] -- Found assimp: /usr/include (found version "5.2.0") 
+[12.327s] -- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+[12.341s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.40.0") found components: thread system filesystem program_options regex iostreams date_time 
+[12.926s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+[12.928s] -- Looking for ignition-math6 -- found version 6.15.1
+[12.931s] -- Searching for dependencies of ignition-math6
+[12.931s] -- Looking for OGRE...
+[12.932s] -- OGRE_PREFIX_WATCH changed.
+[12.934s] -- Checking for module 'OGRE'
+[12.941s] --   Found OGRE, version 1.9.0
+[12.957s] -- Found Ogre Ghadamon (1.9.0)
+[13.638s] -- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+[13.644s] -- Looking for OGRE_Paging...
+[14.528s] -- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+[14.528s] -- Looking for OGRE_Terrain...
+[15.149s] -- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+[15.149s] -- Looking for OGRE_Property...
+[15.737s] -- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+[15.737s] -- Looking for OGRE_RTShaderSystem...
+[16.316s] -- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+[16.316s] -- Looking for OGRE_Volume...
+[16.902s] -- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+[16.902s] -- Looking for OGRE_Overlay...
+[17.590s] -- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+[51.715s] -- Looking for ignition-math6 -- found version 6.15.1
+[51.718s] -- Looking for ignition-transport8 -- found version 8.2.1
+[51.718s] -- Searching for dependencies of ignition-transport8
+[54.789s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") 
+[57.185s] -- Checking for module 'uuid'
+[57.192s] --   Found uuid, version 2.37.2
+[57.208s] -- Found UUID: TRUE  
+[57.210s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[57.210s] -- Searching for dependencies of ignition-msgs5
+[59.637s] -- Looking for ignition-math6 -- found version 6.15.1
+[59.642s] -- Checking for module 'tinyxml2'
+[59.649s] --   Found tinyxml2, version 9.0.0
+[59.667s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[59.669s] -- Looking for ignition-common3 -- found version 3.14.0
+[59.669s] -- Searching for dependencies of ignition-common3
+[59.725s] -- Looking for dlfcn.h - found
+[59.781s] -- Looking for libdl - found
+[59.781s] -- Found DL: TRUE  
+[59.894s] -- Found tinyobjloader: /usr/lib/x86_64-linux-gnu/cmake/tinyobjloader/tinyobjloader-config.cmake (found version "2.0.0") 
+[59.895s] -- Searching for <ignition-common3> component [graphics]
+[59.897s] -- Looking for ignition-common3-graphics -- found version 3.14.0
+[59.897s] -- Searching for dependencies of ignition-common3-graphics
+[59.897s] -- Looking for ignition-math6 -- found version 6.15.1
+[59.900s] -- Looking for ignition-fuel_tools4 -- found version 4.4.0
+[59.900s] -- Searching for dependencies of ignition-fuel_tools4
+[62.390s] -- Found CURL: /usr/lib/x86_64-linux-gnu/libcurl.so (found version "7.81.0")  
+[62.398s] -- Checking for module 'jsoncpp'
+[62.405s] --   Found jsoncpp, version 1.9.5
+[62.422s] -- Found JSONCPP: TRUE  
+[62.425s] -- Checking for module 'libzip'
+[62.432s] --   Found libzip, version 1.7.3
+[62.449s] -- Found ZIP: TRUE  
+[62.449s] -- Looking for ignition-common3 -- found version 3.14.0
+[62.449s] -- Looking for ignition-math6 -- found version 6.15.1
+[62.450s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[62.453s] -- Gazebo version: 11.10
+[62.453s] -- Checking for module 'tbb'
+[62.460s] --   Found tbb, version 2021.5.0
+[62.478s] -- Found gazebo_ros: 3.9.0 (/opt/ros/humble/share/gazebo_ros/cmake)
+[62.481s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[62.507s] -- Found tf2_ros: 0.25.20 (/opt/ros/humble/share/tf2_ros/cmake)
+[62.586s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[64.495s] [31mCMake Error at CMakeLists.txt:29 (find_package):
+[64.495s]   By not providing "Findlivox_ros_driver2.cmake" in CMAKE_MODULE_PATH this
+[64.495s]   project has asked CMake to find a package configuration file provided by
+[64.495s]   "livox_ros_driver2", but CMake did not find one.
+[64.496s] 
+[64.496s]   Could not find a package configuration file provided by "livox_ros_driver2"
+[64.496s]   with any of the following names:
+[64.496s] 
+[64.496s]     livox_ros_driver2Config.cmake
+[64.496s]     livox_ros_driver2-config.cmake
+[64.496s] 
+[64.496s]   Add the installation prefix of "livox_ros_driver2" to CMAKE_PREFIX_PATH or
+[64.496s]   set "livox_ros_driver2_DIR" to a directory containing one of the above
+[64.496s]   files.  If "livox_ros_driver2" provides a separate development package or
+[64.496s]   SDK, be sure it has been installed.
+[64.496s] 
+[64.496s] [0m
+[64.496s] -- Configuring incomplete, errors occurred!
+[64.496s] See also "/home/lzy/deus_simulation/sentry_ws/build/ros2_livox_simulation/CMakeFiles/CMakeOutput.log".
+[64.504s] Invoked command in '/home/lzy/deus_simulation/sentry_ws/build/ros2_livox_simulation' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/lzy/deus_simulation/sentry_ws/src/livox_laser_simulation_ros2-main -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DCMAKE_INSTALL_PREFIX=/home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation
