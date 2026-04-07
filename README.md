@@ -1,6 +1,6 @@
 # 哨兵导航仿真
 
-
+本项目目的是记录我ros和导航的学习过程，以及用于后续导航算法的测试
 
 ## 1. Preparation
 
@@ -53,4 +53,9 @@ colcon build & source install/setup.bash
 
 
 ## 3. run
-comming soon...
+
+### 3.1 single_lidar_control.launch.py
+将哨兵导入到蓝方出生地，并且开启rviz点云可视化，键盘控制节点，可以看到哨兵移动过程中伴随的点云地图变化
+```shell
+ros2 launch deus_simulation single_lidar_control.launch.py
+```

@@ -10,8 +10,14 @@ install(DIRECTORY
   xacro
   worlds
   models
+  rviz
   DESTINATION share/${PROJECT_NAME}
 )
 
+
+install(PROGRAMS
+  scripts/1.py
+  DESTINATION lib/${PROJECT_NAME}
+)
 
 ament_package()

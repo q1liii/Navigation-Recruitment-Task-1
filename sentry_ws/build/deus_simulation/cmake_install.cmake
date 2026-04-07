@@ -49,7 +49,12 @@ if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_
     "/home/lzy/deus_simulation/sentry_ws/src/DEUS_simulation/xacro"
     "/home/lzy/deus_simulation/sentry_ws/src/DEUS_simulation/worlds"
     "/home/lzy/deus_simulation/sentry_ws/src/DEUS_simulation/models"
+    "/home/lzy/deus_simulation/sentry_ws/src/DEUS_simulation/rviz"
     )
+endif()
+
+if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/deus_simulation" TYPE PROGRAM FILES "/home/lzy/deus_simulation/sentry_ws/src/DEUS_simulation/scripts/1.py")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)

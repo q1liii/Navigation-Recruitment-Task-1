@@ -2,10 +2,13 @@
 /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/launch/model.launch.py
 /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/launch/2.launch.py
 /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/urdf/sentry_bot.urdf
+/home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/xacro/box_lidar.xacro
 /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/xacro/sentry_bot.xacro
 /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/worlds/3v3world.sdf
 /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/models/3v3/model.sdf
 /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/models/3v3/model.config
+/home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/rviz/sentry.rviz
+/home/lzy/deus_simulation/sentry_ws/install/deus_simulation/lib/deus_simulation/1.py
 /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/ament_index/resource_index/package_run_dependencies/deus_simulation
 /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/ament_index/resource_index/parent_prefix_path/deus_simulation
 /home/lzy/deus_simulation/sentry_ws/install/deus_simulation/share/deus_simulation/environment/ament_prefix_path.sh
