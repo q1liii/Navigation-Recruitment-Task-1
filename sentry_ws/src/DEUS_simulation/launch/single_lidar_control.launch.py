@@ -140,11 +140,18 @@ def generate_launch_description():
     )
 
     # E. [新增] 启动键盘控制 (在新终端弹出)
+    # node_teleop = Node(
+    #     package='teleop_twist_keyboard',
+    #     executable='teleop_twist_keyboard',
+    #     name='teleop',
+    #     prefix=['xterm -e'], # 关键点：弹出独立窗口运行
+    #     output='screen'
+    # )
     node_teleop = Node(
-        package='teleop_twist_keyboard',
-        executable='teleop_twist_keyboard',
-        name='teleop',
-        prefix=['xterm -e'], # 关键点：弹出独立窗口运行
+        package='deus_simulation', # 你的功能包名
+        executable='sentry_control.py', # 你的脚本文件名
+        name='sentry_control',
+        prefix=['xterm -e'], 
         output='screen'
     )
 

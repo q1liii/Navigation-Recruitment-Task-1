@@ -16,7 +16,7 @@ install(DIRECTORY
 
 
 install(PROGRAMS
-  scripts/1.py
+  scripts/sentry_control.py
   DESTINATION lib/${PROJECT_NAME}
 )
 

@@ -54,7 +54,7 @@ if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/deus_simulation" TYPE PROGRAM FILES "/home/lzy/deus_simulation/sentry_ws/src/DEUS_simulation/scripts/1.py")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/deus_simulation" TYPE PROGRAM FILES "/home/lzy/deus_simulation/sentry_ws/src/DEUS_simulation/scripts/sentry_control.py")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
