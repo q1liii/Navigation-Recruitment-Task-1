@@ -1,3 +1,0 @@
-[0.009s] Invoking command in '/home/lzy/deus_simulation/sentry_ws/build/ros2_livox_simulation': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/lzy/deus_simulation/sentry_ws/src/livox_laser_simulation_ros2-main -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DCMAKE_INSTALL_PREFIX=/home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation
-[0.230s] -- The C compiler identification is GNU 11.4.0
-[1.105s] Invoked command in '/home/lzy/deus_simulation/sentry_ws/build/ros2_livox_simulation' returned '-2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/lzy/deus_simulation/sentry_ws/src/livox_laser_simulation_ros2-main -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DCMAKE_INSTALL_PREFIX=/home/lzy/deus_simulation/sentry_ws/install/ros2_livox_simulation

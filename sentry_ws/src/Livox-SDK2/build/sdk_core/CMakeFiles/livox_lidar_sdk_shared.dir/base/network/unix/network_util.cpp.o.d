@@ -1,7 +1,7 @@
 sdk_core/CMakeFiles/livox_lidar_sdk_shared.dir/base/network/unix/network_util.cpp.o: \
- /home/lzy/deus_simulation/sentry_ws/src/Livox-SDK2/sdk_core/base/network/unix/network_util.cpp \
+ /home/obiwan/deus_simulation/sentry_ws/src/Livox-SDK2/sdk_core/base/network/unix/network_util.cpp \
  /usr/include/stdc-predef.h \
- /home/lzy/deus_simulation/sentry_ws/src/Livox-SDK2/sdk_core/./base/network/network_util.h \
+ /home/obiwan/deus_simulation/sentry_ws/src/Livox-SDK2/sdk_core/./base/network/network_util.h \
  /usr/lib/gcc/x86_64-linux-gnu/11/include/stdint.h /usr/include/stdint.h \
  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
  /usr/include/features.h /usr/include/features-time64.h \

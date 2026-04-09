@@ -8,13 +8,13 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/lzy/deus_simulation/sentry_ws/src/Livox-SDK2/samples/livox_lidar_rmc_time_sync/linux/synchro.cpp" "samples/livox_lidar_rmc_time_sync/CMakeFiles/livox_lidar_rmc_time_sync.dir/linux/synchro.cpp.o" "gcc" "samples/livox_lidar_rmc_time_sync/CMakeFiles/livox_lidar_rmc_time_sync.dir/linux/synchro.cpp.o.d"
-  "/home/lzy/deus_simulation/sentry_ws/src/Livox-SDK2/samples/livox_lidar_rmc_time_sync/main.cpp" "samples/livox_lidar_rmc_time_sync/CMakeFiles/livox_lidar_rmc_time_sync.dir/main.cpp.o" "gcc" "samples/livox_lidar_rmc_time_sync/CMakeFiles/livox_lidar_rmc_time_sync.dir/main.cpp.o.d"
+  "/home/obiwan/deus_simulation/sentry_ws/src/Livox-SDK2/samples/livox_lidar_rmc_time_sync/linux/synchro.cpp" "samples/livox_lidar_rmc_time_sync/CMakeFiles/livox_lidar_rmc_time_sync.dir/linux/synchro.cpp.o" "gcc" "samples/livox_lidar_rmc_time_sync/CMakeFiles/livox_lidar_rmc_time_sync.dir/linux/synchro.cpp.o.d"
+  "/home/obiwan/deus_simulation/sentry_ws/src/Livox-SDK2/samples/livox_lidar_rmc_time_sync/main.cpp" "samples/livox_lidar_rmc_time_sync/CMakeFiles/livox_lidar_rmc_time_sync.dir/main.cpp.o" "gcc" "samples/livox_lidar_rmc_time_sync/CMakeFiles/livox_lidar_rmc_time_sync.dir/main.cpp.o.d"
   )
 
 # Targets to which this target links.
 set(CMAKE_TARGET_LINKED_INFO_FILES
-  "/home/lzy/deus_simulation/sentry_ws/src/Livox-SDK2/build/sdk_core/CMakeFiles/livox_lidar_sdk_static.dir/DependInfo.cmake"
+  "/home/obiwan/deus_simulation/sentry_ws/src/Livox-SDK2/build/sdk_core/CMakeFiles/livox_lidar_sdk_static.dir/DependInfo.cmake"
   )
 
 # Fortran module output directory.

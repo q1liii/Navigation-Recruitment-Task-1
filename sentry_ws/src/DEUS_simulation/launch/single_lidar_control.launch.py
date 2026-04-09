@@ -122,7 +122,7 @@ def generate_launch_description():
             '-entity', 'sentry_bot',
             '-x', '-3.0',
             '-y', '-5.0',
-            '-z', '0.03'
+            '-z', '0.15'
         ],
         output='screen'
     )

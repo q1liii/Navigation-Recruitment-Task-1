@@ -50,7 +50,7 @@
   </link>
 
   <gazebo reference="gimbal_link">
-    <gravity>0</gravity>
+    <gravity>9.8</gravity>
   </gazebo>
 
 
@@ -68,6 +68,8 @@
   </joint>
 
   <gazebo reference="imu_link">
+    <gravity>9.8</gravity>
+
     <sensor name="imu_sensor" type="imu">
       <always_on>true</always_on>
       <update_rate>100</update_rate> <visualize>true</visualize> <plugin name="imu_plugin" filename="libgazebo_ros_imu_sensor.so">

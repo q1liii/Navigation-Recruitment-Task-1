@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I/home/lzy/deus_simulation/sentry_ws/src/Livox-SDK2/sdk_core/../include -I/home/lzy/deus_simulation/sentry_ws/src/Livox-SDK2/sdk_core/../3rdparty -I/home/lzy/deus_simulation/sentry_ws/src/Livox-SDK2/sdk_core/../3rdparty/spdlog -I/home/lzy/deus_simulation/sentry_ws/src/Livox-SDK2/sdk_core/.
+CXX_INCLUDES = -I/home/obiwan/deus_simulation/sentry_ws/src/Livox-SDK2/sdk_core/../include -I/home/obiwan/deus_simulation/sentry_ws/src/Livox-SDK2/sdk_core/../3rdparty -I/home/obiwan/deus_simulation/sentry_ws/src/Livox-SDK2/sdk_core/../3rdparty/spdlog -I/home/obiwan/deus_simulation/sentry_ws/src/Livox-SDK2/sdk_core/.
 
 CXX_FLAGS =  -pthread -Wall -std=gnu++11
 

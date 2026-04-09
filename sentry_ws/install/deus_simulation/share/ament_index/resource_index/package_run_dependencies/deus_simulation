@@ -1,1 +1,0 @@
-rclcpp;rclpy;urdf;xacro;gazebo_ros;robot_state_publisher;geometry_msgs;sensor_msgs;ros2_livox_simulation
