@@ -50,7 +50,7 @@
   </link>
 
   <gazebo reference="gimbal_link">
-    <gravity>9.8</gravity>
+    <gravity>0</gravity>
   </gazebo>
 
 
@@ -68,7 +68,7 @@
   </joint>
 
   <gazebo reference="imu_link">
-    <gravity>9.8</gravity>
+    <gravity>0</gravity>
 
     <sensor name="imu_sensor" type="imu">
       <always_on>true</always_on>
