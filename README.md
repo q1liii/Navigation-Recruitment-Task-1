@@ -27,28 +27,32 @@ git clone https://github.com/ZJUT-Deus/deus_simulation.git
 ```
 
 
-### 2.2 Build & install the Livox-SDK2
-
+### 2.2 One-command init build (recommended, first time only)
 ```shell
-cd workspace/src/Livox-SDK2
-mkdir build
-cd build
-cmake .. && make -j
-sudo make install
+cd deus_simulation
+./scripts/bootstrap_build.sh
+source sentry_ws/install/setup.bash
 ```
 
+> 说明：该脚本仅用于新环境首次初始化。脚本在构建 `livox_ros_driver2` 时会临时删除 `COLCON_IGNORE`，执行 `./build.sh humble` 后自动恢复。
 
-### 2.3 Build the Livox ROS Driver 2:
+### 2.3 Manual build (if needed)
 ```shell
-cd workspace/src/livox_ros_driver2
-source /opt/ros/humble/setup.sh
+# 1) Build & install Livox-SDK2
+cd sentry_ws/src/Livox-SDK2
+cmake -S . -B build
+cmake --build build -j$(nproc)
+sudo cmake --install build
+
+# 2) Build Livox ROS Driver 2 (must use this command)
+cd ../livox_ros_driver2
+source /opt/ros/humble/setup.bash
 ./build.sh humble
-```
 
-### 2.4 Build deus_navigation_simulation
-```shell
-cd workspace
-colcon build & source install/setup.bash
+# 3) Build workspace
+cd ../../
+colcon build
+source install/setup.bash
 ```
 
 
