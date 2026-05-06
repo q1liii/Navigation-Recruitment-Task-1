@@ -89,7 +89,7 @@ def generate_launch_description():
     # 设定文件路径
     xacro_file = os.path.join(pkg_share, 'xacro', 'box_lidar.xacro')
     world_file = os.path.join(pkg_share, 'worlds', '3v3world.sdf')
-    rviz_config_path = os.path.join(pkg_share, 'rviz', 'sentry.rviz')
+    rviz_config_path = os.path.join(pkg_share, 'rviz', 'point-lio.rviz')
     # ===================== 2. 解析 Xacro =====================
     robot_description_config = xacro.process_file(xacro_file).toxml()
 

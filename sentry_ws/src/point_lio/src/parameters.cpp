@@ -12,6 +12,7 @@ std::vector<double> extrinR(9, 0.0);
 state_input state_in;
 state_output state_out;
 std::string lid_topic, imu_topic;
+std::string world_frame = "camera_init", base_frame = "base_footprint";
 bool prop_at_freq_of_imu = true, check_satu = true, con_frame = false, cut_frame = false;
 bool use_imu_as_input = false, space_down_sample = true,
      publish_odometry_without_downsample = false;
@@ -31,6 +32,8 @@ int lidar_type, pcd_save_interval;
 std::vector<double> gravity_init, gravity;
 bool runtime_pos_log, pcd_save_en, path_en, extrinsic_est_en = true;
 bool scan_pub_en, scan_body_pub_en, tf_send_en;
+bool ground_filter_en = false;
+double ground_z_min = -0.15;
 shared_ptr<Preprocess> p_pre;
 shared_ptr<ImuProcess> p_imu;
 double time_update_last = 0.0, time_current = 0.0, time_predict_last_const = 0.0, t_last = 0.0;
@@ -210,6 +213,18 @@ void readParameters(std::shared_ptr<rclcpp::Node> & nh)
 
     nh->declare_parameter<bool>("publish.tf_send_en", true);
     nh->get_parameter("publish.tf_send_en", tf_send_en);
+
+    nh->declare_parameter<std::string>("publish.world_frame", "camera_init");
+    nh->get_parameter("publish.world_frame", world_frame);
+
+    nh->declare_parameter<std::string>("publish.base_frame", "base_footprint");
+    nh->get_parameter("publish.base_frame", base_frame);
+
+    nh->declare_parameter<bool>("preprocess.ground_filter_en", false);
+    nh->get_parameter("preprocess.ground_filter_en", ground_filter_en);
+
+    nh->declare_parameter<double>("preprocess.ground_z_min", -0.15);
+    nh->get_parameter("preprocess.ground_z_min", ground_z_min);
 
     nh->declare_parameter<bool>("runtime_pos_log_enable", false);
     nh->get_parameter("runtime_pos_log_enable", runtime_pos_log);

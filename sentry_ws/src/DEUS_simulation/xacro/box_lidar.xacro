@@ -83,14 +83,14 @@
 
 
   <xacro:mid360 name="mid360" parent="gimbal_link" topic="/livox/lidar">
-    <origin xyz="0 0 0.05" rpy="0 0 0"/> 
+    <origin xyz="0 0 0.02" rpy="0 0 0"/> 
   </xacro:mid360>
 
   <gazebo>
     <plugin name="planar_move" filename="libgazebo_ros_planar_move.so">
       <ros><namespace>/</namespace></ros>
       <publish_odom>true</publish_odom>
-      <publish_odom_tf>true</publish_odom_tf>
+      <publish_odom_tf>false</publish_odom_tf>
       <robot_base_frame>base_footprint</robot_base_frame>
     </plugin>
   </gazebo>

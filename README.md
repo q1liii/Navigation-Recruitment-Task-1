@@ -46,3 +46,9 @@ source sentry_ws/install/setup.bash
 ```shell
 ros2 launch deus_simulation single_lidar_control.launch.py
 ```
+
+### 3.2 single_lidar_control_with_point_lio.launch.py
+在3.1的基础上，开启point_lio节点，可以看到算法生成的栅格地图变化
+```shell
+ros2 launch deus_simulation single_lidar_control_with_point_lio.launch.py
+```

@@ -173,7 +173,7 @@ void publish_init_map(
   pcl::toROSMsg(*init_feats_world, laserCloudmsg);
 
   laserCloudmsg.header.stamp = get_ros_time(lidar_end_time);
-  laserCloudmsg.header.frame_id = "camera_init";
+  laserCloudmsg.header.frame_id = world_frame;
   pubLaserCloudFullRes->publish(laserCloudmsg);
 }
 
@@ -187,7 +187,7 @@ void publish_frame_world(
     pcl::toROSMsg(*feats_down_world, laserCloudmsg);
 
     laserCloudmsg.header.stamp = get_ros_time(lidar_end_time);
-    laserCloudmsg.header.frame_id = "camera_init";
+    laserCloudmsg.header.frame_id = world_frame;
     pubLaserCloudFullRes->publish(laserCloudmsg);
 
     //--------------------------save map-----------------------------------
@@ -225,7 +225,7 @@ void publish_frame_body(
   sensor_msgs::msg::PointCloud2 laserCloudmsg;
   pcl::toROSMsg(*laserCloudIMUBody, laserCloudmsg);
   laserCloudmsg.header.stamp = get_ros_time(lidar_end_time);
-  laserCloudmsg.header.frame_id = "body";
+  laserCloudmsg.header.frame_id = base_frame;
   pubLaserCloudFull_body->publish(laserCloudmsg);
 }
 
@@ -266,8 +266,8 @@ void publish_odometry(
   const rclcpp::Publisher<nav_msgs::msg::Odometry>::SharedPtr & pubOdomAftMapped,
   std::shared_ptr<tf2_ros::TransformBroadcaster> & tf_br)
 {
-  odomAftMapped.header.frame_id = "camera_init";
-  odomAftMapped.child_frame_id = "body";
+  odomAftMapped.header.frame_id = world_frame;
+  odomAftMapped.child_frame_id = base_frame;
   if (publish_odometry_without_downsample) {
     odomAftMapped.header.stamp = get_ros_time(time_current);
   } else {
@@ -279,8 +279,8 @@ void publish_odometry(
 
   if (tf_send_en) {
     geometry_msgs::msg::TransformStamped transform;
-    transform.header.frame_id = "camera_init";
-    transform.child_frame_id = "aft_mapped";
+    transform.header.frame_id = world_frame;
+    transform.child_frame_id = base_frame;
     transform.transform.translation.x = odomAftMapped.pose.pose.position.x;
     transform.transform.translation.y = odomAftMapped.pose.pose.position.y;
     transform.transform.translation.z = odomAftMapped.pose.pose.position.z;
@@ -298,7 +298,7 @@ void publish_path(const rclcpp::Publisher<nav_msgs::msg::Path>::SharedPtr pubPat
   set_posestamp(msg_body_pose.pose);
   // msg_body_pose.header.stamp = ros::Time::now();
   msg_body_pose.header.stamp = get_ros_time(lidar_end_time);
-  msg_body_pose.header.frame_id = "camera_init";
+  msg_body_pose.header.frame_id = world_frame;
   static int jjj = 0;
   jjj++;
   // if (jjj % 2 == 0) // if path is too large, the rvis will crash
@@ -321,7 +321,7 @@ int main(int argc, char ** argv)
   ivox_ = std::make_shared<IVoxType>(ivox_options_);
 
   path.header.stamp = get_ros_time(lidar_end_time);
-  path.header.frame_id = "camera_init";
+  path.header.frame_id = world_frame;
 
   /*** variables definition for counting ***/
   int frame_num = 0;
@@ -478,6 +478,17 @@ int main(int argc, char ** argv)
       } else {
         feats_down_body = Measures.lidar;
         sort(feats_down_body->points.begin(), feats_down_body->points.end(), time_list);
+      }
+      if (ground_filter_en) {
+        auto & pts = feats_down_body->points;
+        pts.erase(
+          std::remove_if(
+            pts.begin(), pts.end(),
+            [](const PointType & p) { return p.z < ground_z_min; }),
+          pts.end());
+        feats_down_body->width = static_cast<uint32_t>(pts.size());
+        feats_down_body->height = 1;
+        feats_down_body->is_dense = false;
       }
       {
         time_seq = time_compressing<int>(feats_down_body);
